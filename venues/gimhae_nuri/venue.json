@@ -1,0 +1,365 @@
+{
+ "id": "gimhae_nuri",
+ "name": "김해문화의전당 누리홀 (Gimhae Nuri Hall)",
+ "glb": "venues/gimhae_nuri/gimhae_nuri.glb",
+ "region": "경남 김해시",
+ "kind": "proscenium",
+ "seats_spec": 525,
+ "seats_built": 519,
+ "fixtures_built": 0,
+ "info": "김해문화의전당 누리홀 (Gimhae Nuri Hall) — 조사(spec.json) 기반 자동 생성. 좌석 519석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  1.6,
+  -4.3
+ ],
+ "dims": {
+  "name": "김해문화의전당 누리홀 (Gimhae Nuri Hall)",
+  "stageW": 18.9,
+  "stageD": 8.6,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 15.0,
+  "proH": 9.35,
+  "houseW": 24.8,
+  "houseD": 17.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 14.1,
+ "hang_h": 13.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 10,
+ "sources": [
+  "refs/site_누리홀_무대기계단면도.gif (래스터 975px, 장치봉 간격 치수 «900·900·1200·1200·3000» = 192px → 26.7px/m, 전체 26~27번 18,030mm=500px → 27.7px/m, 평균 27px/m [계산])",
+  "refs/site_누리홀_무대기계현황.pdf",
+  "refs/site_누리홀_좌석배치도_01.jpg (1층 9줄 × 26 = 234 + 휠체어 6)",
+  "refs/site_누리홀_좌석배치도_02.jpg (2층 뒤 5줄 × 25 = 125 · BOX1/2 2F 각 40 · 3F 각 40 = 160)",
+  "refs/site_누리홀_무대기계평면도1.gif",
+  "refs/site_누리홀_무대기계평면도2.gif",
+  "http://gasc.ghcf.or.kr/content/rental05_02"
+ ],
+ "build_log": [
+  "좌석 생성 519석 (spec seats_total=525)",
+  "라인셋 27개 (배튼 높이 [가정] 10.55m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "SUSPENSION LIGHT BATTEN (번호 2)",
+   "kind": "light",
+   "z": -0.63,
+   "y": 12.5,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUSPENSION LIGHT BATTEN (번호 8)",
+   "kind": "light",
+   "z": -3.41,
+   "y": 12.5,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SUSPENSION LIGHT BATTEN (번호 14)",
+   "kind": "light",
+   "z": -6.41,
+   "y": 12.5,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BATTEN 1",
+   "kind": "fly",
+   "z": 0.0,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 3",
+   "kind": "fly",
+   "z": -1.11,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 4",
+   "kind": "fly",
+   "z": -1.56,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 5",
+   "kind": "fly",
+   "z": -2.0,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 6",
+   "kind": "fly",
+   "z": -2.44,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 7",
+   "kind": "fly",
+   "z": -2.93,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 9",
+   "kind": "fly",
+   "z": -4.19,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 10",
+   "kind": "fly",
+   "z": -4.67,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 11",
+   "kind": "fly",
+   "z": -5.11,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 12",
+   "kind": "fly",
+   "z": -5.52,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 13",
+   "kind": "fly",
+   "z": -5.96,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 15",
+   "kind": "fly",
+   "z": -6.81,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 16",
+   "kind": "fly",
+   "z": -7.22,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 17",
+   "kind": "fly",
+   "z": -7.67,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 18",
+   "kind": "fly",
+   "z": -8.07,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 27",
+   "kind": "fly",
+   "z": -8.63,
+   "y": 10.55,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.95,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 1.95,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

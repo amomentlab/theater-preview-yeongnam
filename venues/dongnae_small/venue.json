@@ -1,0 +1,319 @@
+{
+ "id": "dongnae_small",
+ "name": "동래문화회관 소극장",
+ "glb": "venues/dongnae_small/dongnae_small.glb",
+ "region": "부산 동래구",
+ "kind": "proscenium",
+ "seats_spec": 150,
+ "seats_built": 150,
+ "fixtures_built": 0,
+ "info": "동래문화회관 소극장 — 조사(spec.json) 기반 자동 생성. 좌석 150석. ⚠️ 실측 아님. ⚠️ 가정 많음 — 좌석배치도+무대기계 배치도(순서만), 도면·사진 없음. 무대 높이·경사·천장·라인셋 위치 가정.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.9,
+ "screen": [
+  0,
+  2.2,
+  -2.3
+ ],
+ "dims": {
+  "name": "동래문화회관 소극장",
+  "stageW": 12.8,
+  "stageD": 4.6,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 9.4,
+  "proH": 4.0,
+  "houseW": 14.0,
+  "houseD": 10.6,
+  "ceilH": 5.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 5.0,
+ "hang_h": 5.6,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 28,
+ "sources": [
+  "동래문화회관 소극장 https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000605001002000",
+  "refs/dn_[사진]좌석배치도.jpg (누리집 좌석배치도 — 축척 없음, 좌석 0.5m 로 축척 약 64px/m)",
+  "refs/dn_[첨부1]무대(기계)시설현황_소극장.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 150석 (spec seats_total=150)",
+  "라인셋 메인커튼 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 현수막바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 No.1세트바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 드로우커튼 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 No.2세트바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 헤드커튼 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 No.3세트바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 롤스크린 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 커버커튼 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "라인셋 9개 (배튼 높이 [가정] 5.8m)",
+  "[가정] No.1 서스 라이트 바텐 높이 없음 → 5.8m",
+  "걸이 No.1 서스 라이트 바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "[가정] No.2 서스 라이트 바텐 높이 없음 → 5.8m",
+  "걸이 No.2 서스 라이트 바텐 높이 5.8 → 5.3 (그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "No.1 서스 라이트 바텐",
+   "kind": "light",
+   "z": -1.04,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.2 서스 라이트 바텐",
+   "kind": "light",
+   "z": -3.14,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "씰링 라이트 바텐",
+   "kind": "light",
+   "z": 4.0,
+   "y": 5.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "메인 커튼(전동)",
+   "kind": "fly",
+   "z": -0.2,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "현수막 바텐",
+   "kind": "fly",
+   "z": -0.62,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.1 세트 바텐",
+   "kind": "fly",
+   "z": -1.46,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "드로우 커튼",
+   "kind": "fly",
+   "z": -1.88,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.2 세트 바텐",
+   "kind": "fly",
+   "z": -2.3,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "헤드 커튼",
+   "kind": "fly",
+   "z": -2.72,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "No.3 세트 바텐",
+   "kind": "fly",
+   "z": -3.56,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "롤 스크린",
+   "kind": "fly",
+   "z": -3.98,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  },
+  {
+   "name": "커버 커튼",
+   "kind": "fly",
+   "z": -4.4,
+   "y": 5.3,
+   "x0": -4.7,
+   "x1": 4.7,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 5.8,
+   "clamp_by": "그리드 무대+5.00=5.60m(spec stage.grid_height)−0.3"
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -4.6,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.7,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.7,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

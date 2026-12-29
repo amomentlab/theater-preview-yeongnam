@@ -1,0 +1,505 @@
+{
+ "id": "hamyang_arts_grand",
+ "name": "함양문화예술회관 대공연장 (Hamyang Culture & Arts Center Great Theater)",
+ "glb": "venues/hamyang_arts_grand/hamyang_arts_grand.glb",
+ "region": "경남 함양군",
+ "kind": "proscenium",
+ "seats_spec": 480,
+ "seats_built": 480,
+ "fixtures_built": 0,
+ "info": "함양문화예술회관 대공연장 (Hamyang Culture & Arts Center Great Theater) — 조사(spec.json) 기반 자동 생성. 좌석 480석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 447대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 10.4,
+ "screen": [
+  0,
+  2.4000000000000004,
+  -3.935
+ ],
+ "dims": {
+  "name": "함양문화예술회관 대공연장 (Hamyang Culture & Arts Center Great Theater)",
+  "stageW": 28.04,
+  "stageD": 7.87,
+  "stageH": 0.8,
+  "apronD": 1.36,
+  "proW": 14.25,
+  "proH": 6.91,
+  "houseW": 19.0,
+  "houseD": 23.3,
+  "ceilH": 11.0,
+  "stageX": [
+   -16.62,
+   12.2
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 447,
+ "fit_depth": 6.53,
+ "grid_h": 18.26,
+ "hang_h": 16.8,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 21,
+ "sources": [
+  "refs/kocacadb_report_ALL.json (한문연 극장기술정보DB 2013-017)",
+  "refs/kocacadb_filePutCrossSect_HAMYANG (S).pdf (단면 A1 1/100, 2014.01 — 28.35pt/m, 피트 앞벽 x1256pt + kc 4,910 = 프로시니엄 뒷면 x1395pt 로 축척 확인; 래스터 윤곽으로 단 판독)",
+  "refs/kocacadb_filePutFloorplan_HAMYANG (G).pdf (평면 — 1층 앞열만 그려짐)",
+  "refs/kocacadb_MfilePutPDF_diagram_hamyang_201704.pdf",
+  "refs/kocacadb_filePutCAD_HAMYANG-201412.dwg (열지 못함)"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 28.04 (spec) · 날개 바깥 x -16.62 ~ 14.02 (프로시니엄 14.25 + 날개 9.495/5.075)",
+  "무대 벽 = 날개 값(walls_from_wings): x -16.62 ~ 12.2 (프로시니엄 14.25 + 하수 9.495 / 상수 5.075)",
+  "피트 14.25×3.55 아래 2.5m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 480석 (spec seats_total=480)",
+  "라인셋 21개 (배튼 높이 [가정] 8.91m)",
+  "[가정] 조명사다리 1(#1 Light Ladder) 높이 없음 → 8.91m",
+  "[가정] 조명사다리 2(#2 Light Ladder) 높이 없음 → 8.91m",
+  "[가정] 조명사다리 3(#3 Light Ladder) 높이 없음 → 8.91m",
+  "[가정] 조명사다리 4(#4 Light Ladder) 높이 없음 → 8.91m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 447"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1(#1 Light Batten)",
+   "kind": "light",
+   "z": -1.05,
+   "y": 16.8,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2(#2 Light Batten)",
+   "kind": "light",
+   "z": -2.62,
+   "y": 16.8,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3(#3 Light Batten)",
+   "kind": "light",
+   "z": -4.67,
+   "y": 16.8,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명(Sky CYC. Light)",
+   "kind": "light",
+   "z": -5.47,
+   "y": 16.8,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 1(#1 Light Ladder)",
+   "kind": "light",
+   "z": -0.95,
+   "y": 8.91,
+   "x0": 7.425,
+   "x1": 8.625,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 2(#2 Light Ladder)",
+   "kind": "light",
+   "z": -3.89,
+   "y": 8.91,
+   "x0": 7.425,
+   "x1": 8.625,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 3(#3 Light Ladder)",
+   "kind": "light",
+   "z": -0.95,
+   "y": 8.91,
+   "x0": -8.625,
+   "x1": -7.425,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 4(#4 Light Ladder)",
+   "kind": "light",
+   "z": -3.89,
+   "y": 8.91,
+   "x0": -8.625,
+   "x1": -7.425,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "윗조리개(Hard Teaser) + 머리막(House Border)",
+   "kind": "fly",
+   "z": -0.28,
+   "y": 8.91,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "모양막(Contour Curtain)",
+   "kind": "fly",
+   "z": -0.5,
+   "y": 8.91,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1(#1 Set Batten)",
+   "kind": "fly",
+   "z": -1.41,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2(#2 Set Batten)",
+   "kind": "fly",
+   "z": -1.73,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3(#3 Set Batten)",
+   "kind": "fly",
+   "z": -2.13,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1(#1 Draw Curtain) + 머리막(House Border)",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 8.91,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막(Screen)",
+   "kind": "fly",
+   "z": -3.36,
+   "y": 8.91,
+   "x0": -7.7,
+   "x1": 7.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4(#4 Set Batten)",
+   "kind": "fly",
+   "z": -3.67,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5(#5 Set Batten)",
+   "kind": "fly",
+   "z": -3.98,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6(#6 Set Batten)",
+   "kind": "fly",
+   "z": -4.26,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7(#7 Set Batten)",
+   "kind": "fly",
+   "z": -5.06,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8(#8 Set Batten)",
+   "kind": "fly",
+   "z": -5.76,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2(#2 Draw Curtain) + 머리막(House Border)",
+   "kind": "fly",
+   "z": -6.05,
+   "y": 8.91,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "후사막(Rear Screen)",
+   "kind": "fly",
+   "z": -6.37,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막(Cyclorama)",
+   "kind": "fly",
+   "z": -6.53,
+   "y": 8.91,
+   "x0": -8.1,
+   "x1": 8.1,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -6.53,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 9.495,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 5.075,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight Hanil E&C / Spot Light 1000W",
+   "c": 106,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS ETC / Sourse Four 750W",
+   "c": 32,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom ETC / Sourse Four Zoom 750W",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Robert Juliat / 611SX 1200W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light Hanil E&C / Upper Light 250W",
+   "c": 120,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light Acme / Splendor 90 LED Wash 270W",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Acme / Xperior 5R BEAM 290W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving Light Acme / Xperior 700SZ Spot 700W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight Ushio / Xenon 1000W",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "PAR Light Hanil E&C / PAR64 CP61 1000W",
+   "c": 63,
+   "k": "par"
+  },
+  {
+   "t": "PAR Light - / 4 Lite Bank 250W",
+   "c": 2,
+   "k": "par"
+  },
+  {
+   "t": "PAR Light - / 8 Lite Molephay 250W",
+   "c": 1,
+   "k": "par"
+  },
+  {
+   "t": "Fog Machine Antari / Z-1200 Ⅱ 1200W",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Laser Showpark / D650RGBP -W",
+   "c": 1,
+   "k": "par"
+  },
+  {
+   "t": "Iris - -W",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "GOBO Holder - -W",
+   "c": 50,
+   "k": ""
+  }
+ ]
+}

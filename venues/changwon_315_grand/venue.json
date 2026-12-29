@@ -1,0 +1,647 @@
+{
+ "id": "changwon_315_grand",
+ "name": "3·15아트센터 대극장 (3·15 Art Center Grand Theater)",
+ "glb": "venues/changwon_315_grand/changwon_315_grand.glb",
+ "region": "경남 창원시 마산회원구",
+ "kind": "proscenium",
+ "seats_spec": 1182,
+ "seats_built": 1162,
+ "fixtures_built": 0,
+ "info": "3·15아트센터 대극장 (3·15 Art Center Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 1162석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.4,
+ "screen": [
+  0,
+  2.6,
+  -8.0
+ ],
+ "dims": {
+  "name": "3·15아트센터 대극장 (3·15 Art Center Grand Theater)",
+  "stageW": 21.0,
+  "stageD": 16.0,
+  "stageH": 1.0,
+  "apronD": 1.5,
+  "proW": 17.0,
+  "proH": 10.0,
+  "houseW": 30.0,
+  "houseD": 25.0,
+  "ceilH": 15.0,
+  "stageX": [
+   -28.5,
+   28.5
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": 15.45,
+ "grid_h": 23.0,
+ "hang_h": 22.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "refs/cwcf_315아트센터_대극장_무대기계현황_2018.pdf",
+  "refs/cwcf_315아트센터_대극장_무대배치도_2018.pdf (래스터 평면, 500mm 모눈 — P.A.W 17000 = 470px(0.46배 화면) 로 27.3px/m [계산])",
+  "refs/cwcf_315아트센터_대극장_좌석배치도2023.xls (줄별 좌석 번호 셀, 옆 블록 열 번호 칸 뺌: 1층 20줄 834 · 2층 6줄 250)",
+  "refs/cwcf_315아트센터_대극장_Fly_Batten_List_2018.pdf",
+  "refs/cwcf_315아트센터_대극장_공연장단면.dwg·평면모눈.dwg (열지 못함)",
+  "https://www.cwcf.or.kr/rental/rental_315art.asp"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 21.0 (spec) · 날개 바깥 x -28.5 ~ 28.5 (프로시니엄 17.0 + 날개 20.0/20.0)",
+  "좌석 생성 1162석 (spec seats_total=1182)",
+  "라인셋 47개 (배튼 높이 [가정] 12.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "#43 UPPER HORI. LIGHT BATTEN",
+   "kind": "light",
+   "z": -14.58,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#37 NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -12.27,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#30 NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -9.89,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#25 NO.2 TOP LIGHT BRIDGE",
+   "kind": "light",
+   "z": -8.1,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#16 NO.1 TOP LIGHT BRIDGE",
+   "kind": "light",
+   "z": -4.84,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#08 PROSCENIUM LIGHT BRIDGE",
+   "kind": "light",
+   "z": -1.9,
+   "y": 22.5,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#47 HORIZONTAL CURTAIN(W)",
+   "kind": "fly",
+   "z": -15.9,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#46 HORIZONTAL CURTAIN(B)",
+   "kind": "fly",
+   "z": -15.46,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#45 NO.24 SET BATTEN",
+   "kind": "fly",
+   "z": -15.05,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#44 NO.23 SET BATTEN",
+   "kind": "fly",
+   "z": -14.8,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#42 REAR SCREEN",
+   "kind": "fly",
+   "z": -14.1,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#41 NO.4 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -13.74,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#40 F.S.R.B",
+   "kind": "fly",
+   "z": -13.33,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#39 NO.22 SET BATTEN",
+   "kind": "fly",
+   "z": -12.89,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#38 NO.21 SET BATTEN",
+   "kind": "fly",
+   "z": -12.64,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#36 NO.20 SET BATTEN",
+   "kind": "fly",
+   "z": -11.87,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#35 NO.19 SET BATTEN",
+   "kind": "fly",
+   "z": -11.61,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#34 NO.18 SET BATTEN",
+   "kind": "fly",
+   "z": -11.36,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#33 NO.3 U.S.R.B",
+   "kind": "fly",
+   "z": -11.14,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#32 NO.17 SET BATTEN",
+   "kind": "fly",
+   "z": -10.62,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#31 NO.16 SET BATTEN",
+   "kind": "fly",
+   "z": -10.4,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#29 NO.3 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -9.49,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#28 NO.15 SET BATTEN",
+   "kind": "fly",
+   "z": -8.94,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#27 NO.14 SET BATTEN",
+   "kind": "fly",
+   "z": -8.72,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#26 NO.13 SET BATTEN",
+   "kind": "fly",
+   "z": -8.46,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#24 NO.12 SET BATTEN",
+   "kind": "fly",
+   "z": -7.66,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#23 NO.11 SET BATTEN",
+   "kind": "fly",
+   "z": -7.29,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#22 NO.2 U.S.R.B",
+   "kind": "fly",
+   "z": -7.07,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#21 NO.10 SET BATTEN",
+   "kind": "fly",
+   "z": -6.63,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#20 NO.9 SET BATTEN",
+   "kind": "fly",
+   "z": -6.34,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#19 NO.8 SET BATTEN",
+   "kind": "fly",
+   "z": -6.04,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#18 NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -5.79,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#17 NO.7 SET BATTEN",
+   "kind": "fly",
+   "z": -5.42,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#15 NO.6 SET BATTEN",
+   "kind": "fly",
+   "z": -4.36,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#14 NO.5 SET BATTEN",
+   "kind": "fly",
+   "z": -4.07,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#13 NO.4 SET BATTEN",
+   "kind": "fly",
+   "z": -3.77,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#12 BATTEN",
+   "kind": "fly",
+   "z": -3.59,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#11 NO.3 SET BATTEN",
+   "kind": "fly",
+   "z": -3.3,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#10 NO.1 U.S.R.B",
+   "kind": "fly",
+   "z": -3.04,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#09 NO.2 SET BATTEN",
+   "kind": "fly",
+   "z": -2.45,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#07 NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -1.25,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#06 NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": -0.84,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#05 MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.66,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#04 SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.33,
+   "y": 12.2,
+   "x0": -9.75,
+   "x1": 9.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -15.45,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 20.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 20.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

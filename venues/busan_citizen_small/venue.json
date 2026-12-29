@@ -1,0 +1,430 @@
+{
+ "id": "busan_citizen_small",
+ "name": "부산시민회관 소극장 (Busan Citizen's Hall Little Theater)",
+ "glb": "venues/busan_citizen_small/busan_citizen_small.glb",
+ "region": "부산 동구",
+ "kind": "proscenium",
+ "seats_spec": 395,
+ "seats_built": 389,
+ "fixtures_built": 0,
+ "info": "부산시민회관 소극장 (Busan Citizen's Hall Little Theater) — 조사(spec.json) 기반 자동 생성. 좌석 389석. ⚠️ 실측 아님. ⚠️ 좌석 수가 자료마다 다름(좌석도 395 · 누리집 391 · 기술정보 413) — 좌석도로 세움. 1층 3~5열 깊이·2층 18·19열 높이·2층 구역 x 는 가정. 휠체어 6 미작도. 객석 벽은 앞이 좁고(프로시니엄 폭) 뒤가 넓은 꼴인데 빌더 사다리꼴로 근사",
+ "light_note": "조명: 보유 145대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 6.6,
+ "screen": [
+  0,
+  2.285,
+  -2.9415
+ ],
+ "dims": {
+  "name": "부산시민회관 소극장 (Busan Citizen's Hall Little Theater)",
+  "stageW": 17.63,
+  "stageD": 5.88,
+  "stageH": 0.69,
+  "apronD": 2.51,
+  "proW": 11.28,
+  "proH": 5.92,
+  "houseW": 18.0,
+  "houseD": 22.0,
+  "ceilH": 7.2
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a2685d",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a2685d",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#a48461",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc6b8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#d8a46e",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f57",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a3030",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 145,
+ "fit_depth": null,
+ "grid_h": 10.25,
+ "hang_h": 10.38,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 18,
+ "sources": [
+  "부산시민회관 누리집 https://www.bscc.or.kr/06_intro/?mcode=0406050100",
+  "refs/bscc_92052_시민회관_소극장 무대기술정보_202603.pdf (2026.03)",
+  "refs/bscc_92053_소극장 측면도(26.11.27 수정).pdf (벡터 판독 14.17pt/m — 라인셋 지시선 #1 308·#15 4830 과 맞음, 영점선 page y 604.2, 무대 바닥 page x 144.1)",
+  "refs/bscc_92054_소극장 평면도(26.11.27 수정).pdf (14.17pt/m — 앞무대 끝 2.46 = 기술정보 −2,512 와 맞음)",
+  "refs/bscc_92046_소극장 좌석배치도.xlsx",
+  "refs/r12_kocacadb_report_ALL.json (극장DB)",
+  "극장DB https://www.kocacadb.or.kr"
+ ],
+ "build_log": [
+  "좌석 생성 389석 (spec seats_total=395)",
+  "라인셋 11개 (배튼 높이 [가정] 7.81m)",
+  "[가정] 보더라이트+머리막 1 높이 없음 → 7.81m",
+  "[가정] 조명봉 1 높이 없음 → 7.81m",
+  "[가정] 조명봉 2 높이 없음 → 7.81m",
+  "[가정] 하늘막상단조명+머리막 2 높이 없음 → 7.81m",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 7.81m",
+  "걸이 앞무대조명 (Apron Light) 높이 7.81 → 7.0 (객석 천장 7.20m(spec house.ceiling_height)−0.2)",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 145"
+ ],
+ "rig": [
+  {
+   "name": "보더라이트+머리막 1",
+   "kind": "light",
+   "z": -0.87,
+   "y": 7.805,
+   "x0": -6.03,
+   "x1": 6.03,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.214,
+   "y": 7.805,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -2.352,
+   "y": 7.805,
+   "x0": -6.03,
+   "x1": 6.03,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명+머리막 2",
+   "kind": "light",
+   "z": -3.679,
+   "y": 7.805,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 1.334,
+   "y": 7.0,
+   "x0": -4.62,
+   "x1": 4.62,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 7.805,
+   "clamp_by": "객석 천장 7.20m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 11.3,
+   "y": 6.6,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 좌 (Box Room)",
+   "kind": "boom",
+   "z": 7.7,
+   "y": 3.9,
+   "x0": -8.4,
+   "x1": -8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 우 (Box Room)",
+   "kind": "boom",
+   "z": 7.7,
+   "y": 3.9,
+   "x0": 8.0,
+   "x1": 8.4,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.308,
+   "y": 7.805,
+   "x0": -6.23,
+   "x1": 6.23,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -0.584,
+   "y": 7.805,
+   "x0": -7.315,
+   "x1": 7.315,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -1.561,
+   "y": 7.805,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -1.966,
+   "y": 7.805,
+   "x0": -7.455,
+   "x1": 7.455,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -2.676,
+   "y": 7.805,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3",
+   "kind": "fly",
+   "z": -3.035,
+   "y": 7.805,
+   "x0": -7.565,
+   "x1": 7.565,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -3.39,
+   "y": 7.805,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -3.945,
+   "y": 7.805,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정하늘막",
+   "kind": "fly",
+   "z": -4.159,
+   "y": 7.805,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막",
+   "kind": "fly",
+   "z": -4.412,
+   "y": 7.805,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막+가림막",
+   "kind": "fly",
+   "z": -4.83,
+   "y": 7.805,
+   "x0": -6.865,
+   "x1": 6.865,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -5.883,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.21,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.14,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Moving Wash JB A8",
+   "c": 7,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 1kW (Selecon HL)",
+   "c": 40,
+   "k": "fresnel"
+  },
+  {
+   "t": "Plano Convex 1kW (Selecon HL)",
+   "c": 20,
+   "k": ""
+  },
+  {
+   "t": "ERS Selecon 15-35 Zoom",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 13,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 26°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 36°",
+   "c": 7,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 6,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP61/62",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "PAR46",
+   "c": 16,
+   "k": "par"
+  }
+ ]
+}

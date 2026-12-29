@@ -1,0 +1,206 @@
+{
+ "id": "bscc_chamber",
+ "name": "부산문화회관 챔버홀 (Busan Cultural Center Chamber Hall)",
+ "glb": "venues/bscc_chamber/bscc_chamber.glb",
+ "region": "부산 남구",
+ "kind": "concert",
+ "seats_spec": 410,
+ "seats_built": 410,
+ "fixtures_built": 0,
+ "info": "부산문화회관 챔버홀 (Busan Cultural Center Chamber Hall) — 조사(spec.json) 기반 자동 생성. 좌석 410석. ⚠️ 실측 아님. ⚠️ 2017 챔버홀 조성 도면 기준. 무대 위는 그리드 없이 배튼 4본. 천장조명봉 위치·뒤구역 6·7열 높이는 가정. 휠체어 4 미작도",
+ "light_note": "조명: 보유 25대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 5.0,
+ "screen": [
+  0,
+  2.2600000000000002,
+  -3.2
+ ],
+ "dims": {
+  "name": "부산문화회관 챔버홀 (Busan Cultural Center Chamber Hall)",
+  "stageW": 11.0,
+  "stageD": 6.4,
+  "stageH": 0.66,
+  "apronD": 0.0,
+  "proW": 11.0,
+  "proH": 5.6,
+  "houseW": 18.2,
+  "houseD": 23.1,
+  "ceilH": 5.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6348",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f6348",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f63",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d6cfc4",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ba8f63",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f57",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#634e40",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 25,
+ "fit_depth": null,
+ "grid_h": 6.0,
+ "hang_h": 5.26,
+ "assumed_keys": [],
+ "assumption_count": 11,
+ "sources": [
+  "부산문화회관 대관안내 https://www.bscc.or.kr/06_intro/?mcode=0406050100",
+  "refs/91450_문화회관_챔버홀 무대기술정보(ver.202603).pdf (2026.03)",
+  "refs/91451_챔버홀 무대측면도.pdf (챔버홀 단면도 A-210, 2017.03, 1/100(A3) — 벡터 28.34pt/m, 치수 29,500 = 836pt 로 확인. 무대 앞선 page x 791.7)",
+  "refs/91452_챔버홀 무대평면도.pdf (챔버홀 평면도 A-202, 2017.03, 1/150(A3) — 18.9pt/m, 치수 24,000 = 453pt)",
+  "refs/91456_좌석배치도_챔버홀.xlsx"
+ ],
+ "build_log": [
+  "좌석 생성 410석 (spec seats_total=410)",
+  "라인셋 1개 (배튼 높이 [가정] 5.26m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 25"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1 (#1 Light Batten)",
+   "kind": "light",
+   "z": -1.25,
+   "y": 5.26,
+   "x0": -4.55,
+   "x1": 4.55,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2 (#2 Light Batten)",
+   "kind": "light",
+   "z": -4.6,
+   "y": 5.26,
+   "x0": -3.9,
+   "x1": 3.9,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 1 (#1 Ceiling Light)",
+   "kind": "light",
+   "z": 4.0,
+   "y": 5.2,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉",
+   "kind": "fly",
+   "z": -5.8,
+   "y": 5.26,
+   "x0": -3.9,
+   "x1": 3.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -6.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Marumo 650W",
+   "c": 15,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source 4WRD II 50°",
+   "c": 8,
+   "k": "ers"
+  }
+ ]
+}

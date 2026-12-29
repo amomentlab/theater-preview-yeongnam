@@ -1,0 +1,692 @@
+{
+ "id": "busan_edu_student_grand",
+ "name": "부산광역시교육청학생예술문화회관 대극장 (Busan Education Arts and Culture Center for Students, Grand Theater)",
+ "glb": "venues/busan_edu_student_grand/busan_edu_student_grand.glb",
+ "region": "부산 북구",
+ "kind": "proscenium",
+ "seats_spec": 999,
+ "seats_built": 989,
+ "fixtures_built": 0,
+ "info": "부산광역시교육청학생예술문화회관 대극장 (Busan Education Arts and Culture Center for Students, Grand Theater) — 조사(spec.json) 기반 자동 생성. 좌석 989석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 열별 좌석 수·구역은 합계에 맞춘 가정. 무대 옆벽은 사다리꼴인데 최소폭 직사각형으로. 피트는 내린 상태. 휠체어 10 미작도",
+ "light_note": "조명: 보유 384대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.9,
+ "screen": [
+  0,
+  2.39,
+  -8.02
+ ],
+ "dims": {
+  "name": "부산광역시교육청학생예술문화회관 대극장 (Busan Education Arts and Culture Center for Students, Grand Theater)",
+  "stageW": 43.18,
+  "stageD": 16.04,
+  "stageH": 0.79,
+  "apronD": 1.2,
+  "proW": 17.51,
+  "proH": 10.96,
+  "houseW": 30.0,
+  "houseD": 24.6,
+  "ceilH": 14.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a25256",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a25256",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#906c56",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d8d0c4",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1c1c1c",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a2c28",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 384,
+ "fit_depth": null,
+ "grid_h": 25.41,
+ "hang_h": 24.29,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 22,
+ "sources": [
+  "부산학생예술문화회관 대극장 https://home.pen.go.kr/bacs/cm/cntnts/cntntsView.do?mi=10276&cntntsId=850",
+  "refs/r12_kocacadb_report_ALL.json (kocacadb 극장기술정보)",
+  "refs/bacs_1.pdf (대극장 무대기술자료 p3~4)",
+  "refs/r12_kocacadb_BUSAN-S-G-S.pdf (단면 1/100 A1 = 1/200 A3, 14.17pt/m — 라인셋 표식 −01·−03 위치로 영점선 page x 679.2 확인, 무대 바닥 page y 660)",
+  "refs/bacs_2.pdf (무대 평면 1/200, 14.17pt/m — X5~X6 7,800 으로 확인) · refs/r12_kocacadb_BUSAN-S-G-G.pdf",
+  "refs/bacs_3.pdf (무대기계 단면) · refs/bacs_4.pdf (조명 회로도)"
+ ],
+ "build_log": [
+  "피트 14.06×2.38 아래 2.63m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 989석 (spec seats_total=999)",
+  "라인셋 32개 (배튼 높이 [가정] 12.95m)",
+  "[가정] 조명봉 1 높이 없음 → 12.95m",
+  "[가정] 조명봉 2 높이 없음 → 12.95m",
+  "[가정] 조명봉 3 높이 없음 → 12.95m",
+  "[가정] 조명봉 4 높이 없음 → 12.95m",
+  "[가정] 하늘막상단조명 높이 없음 → 12.95m",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 12.95m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 384"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.801,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -5.112,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -7.817,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4",
+   "kind": "light",
+   "z": -11.218,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -12.67,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 1 (#1 Ceiling Room)",
+   "kind": "light",
+   "z": 13.4,
+   "y": 14.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 2 (#2 Ceiling Room)",
+   "kind": "light",
+   "z": 21.7,
+   "y": 14.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 9.8,
+   "y": 9.5,
+   "x0": -14.8,
+   "x1": -14.4,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 우 (Box Boom)",
+   "kind": "boom",
+   "z": 9.8,
+   "y": 9.5,
+   "x0": 14.4,
+   "x1": 14.8,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 1.0,
+   "y": 12.95,
+   "x0": -8.01,
+   "x1": 8.01,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "발코니 (2층 난간)",
+   "kind": "light",
+   "z": 15.4,
+   "y": 8.09,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "윗조리개",
+   "kind": "fly",
+   "z": -0.354,
+   "y": 12.95,
+   "x0": -9.315,
+   "x1": 9.315,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.817,
+   "y": 12.95,
+   "x0": -9.545,
+   "x1": 9.545,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -1.09,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -1.429,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3 + 다리막",
+   "kind": "fly",
+   "z": -2.196,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -3.238,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -3.462,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -3.717,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -3.965,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8",
+   "kind": "fly",
+   "z": -4.213,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9",
+   "kind": "fly",
+   "z": -4.454,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10",
+   "kind": "fly",
+   "z": -4.745,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11",
+   "kind": "fly",
+   "z": -5.414,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12",
+   "kind": "fly",
+   "z": -5.856,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13",
+   "kind": "fly",
+   "z": -6.804,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 14 + 끌막 1",
+   "kind": "fly",
+   "z": -7.112,
+   "y": 12.95,
+   "x0": -9.405,
+   "x1": 9.405,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 15",
+   "kind": "fly",
+   "z": -7.417,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 16",
+   "kind": "fly",
+   "z": -8.228,
+   "y": 12.95,
+   "x0": -9.52,
+   "x1": 9.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 17",
+   "kind": "fly",
+   "z": -8.498,
+   "y": 12.95,
+   "x0": -9.485,
+   "x1": 9.485,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 18",
+   "kind": "fly",
+   "z": -8.937,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 19",
+   "kind": "fly",
+   "z": -9.225,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 20 + 끌막 2",
+   "kind": "fly",
+   "z": -9.532,
+   "y": 12.95,
+   "x0": -9.415,
+   "x1": 9.415,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 21",
+   "kind": "fly",
+   "z": -10.503,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 22",
+   "kind": "fly",
+   "z": -10.834,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 23",
+   "kind": "fly",
+   "z": -11.539,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 24",
+   "kind": "fly",
+   "z": -12.01,
+   "y": 12.95,
+   "x0": -9.505,
+   "x1": 9.505,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 25",
+   "kind": "fly",
+   "z": -13.169,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 26",
+   "kind": "fly",
+   "z": -13.433,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 27",
+   "kind": "fly",
+   "z": -13.675,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 28",
+   "kind": "fly",
+   "z": -13.932,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 29",
+   "kind": "fly",
+   "z": -14.2,
+   "y": 12.95,
+   "x0": -9.5,
+   "x1": 9.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 30",
+   "kind": "fly",
+   "z": -14.637,
+   "y": 12.95,
+   "x0": -9.51,
+   "x1": 9.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -16.04,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 12.84,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 12.84,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "장치봉 3 + 다리막"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex Robert Juliat 310",
+   "c": 80,
+   "k": ""
+  },
+  {
+   "t": "ERS Source Four",
+   "c": 112,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom",
+   "c": 74,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom Robert Juliat 711SX2",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 72,
+   "k": "par"
+  },
+  {
+   "t": "Moving Ayrton Mistral S",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Moving Ayrton Diablo S",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Moving Ayrton Argo6 FX",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Follow Spot Robert Juliat Victor",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

@@ -1,0 +1,1142 @@
+{
+ "id": "dream_theatre_busan",
+ "name": "드림씨어터 (Dream Theatre Busan)",
+ "glb": "venues/dream_theatre_busan/dream_theatre_busan.glb",
+ "region": "부산 남구",
+ "kind": "proscenium",
+ "seats_spec": 1727,
+ "seats_built": 1699,
+ "fixtures_built": 0,
+ "info": "드림씨어터 (Dream Theatre Busan) — 조사(spec.json) 기반 자동 생성. 좌석 1699석. ⚠️ 실측 아님. ⚠️ 좌석배치도·2·3층 평면 없음 — 1층은 평면 의자 자동 검출, 2·3층은 단면 열 수에 좌석 수를 나눈 가정. 1층 뒤 14열 위치는 단면과 1~2줄 어긋나 근사. 후무대·측무대 크기 차이는 직사각형으로",
+ "light_note": "조명: 보유 213대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 19.4,
+ "screen": [
+  0,
+  2.62,
+  -9.0
+ ],
+ "dims": {
+  "name": "드림씨어터 (Dream Theatre Busan)",
+  "stageW": 38.0,
+  "stageD": 18.0,
+  "stageH": 1.02,
+  "apronD": 1.2,
+  "proW": 16.0,
+  "proH": 12.0,
+  "houseW": 31.0,
+  "houseD": 31.8,
+  "ceilH": 20.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#854b52",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#854b52",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#795646",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1e1e22",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff354f",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2a2024",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 213,
+ "fit_depth": null,
+ "grid_h": 26.0,
+ "hang_h": 25.52,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "드림씨어터 대관 안내(누리집) ⚠️ URL 확인 필요",
+  "refs/unzip/Dream Theatre_Facilities & Equipment.pdf (드림씨어터 시설개요 Ver.2019.6)",
+  "refs/unzip/Dream Theatre_Ground Plan & Section.pdf (1층 평면 + 종단면 한 장, 글자 없음 — 축척: 단면 층고 치수 6,000 = 301.7pt → 50.3pt/m, 평면 프로시니엄 16m = 793~811pt 로 확인)",
+  "refs/unzip/Dream Theatre_Stage Lighting Circuit Plan.pdf",
+  "refs/unzip/Dream Theatre_Audio System Pannel Plan.pdf"
+ ],
+ "build_log": [
+  "피트 16.4×1.8 아래 2.1m (뚜껑 덮인 상태로 객석 바닥 연속 — 웹에선 열린 구멍 대신 검은 바닥으로 표시)",
+  "좌석 생성 1699석 (spec seats_total=1727)",
+  "라인셋 80개 (배튼 높이 [가정] 14.22m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 213"
+ ],
+ "rig": [
+  {
+   "name": "1 Ceiling",
+   "kind": "light",
+   "z": 4.0,
+   "y": 19.0,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2 Ceiling",
+   "kind": "light",
+   "z": 11.5,
+   "y": 19.0,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "3 Ceiling",
+   "kind": "light",
+   "z": 18.5,
+   "y": 19.0,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "핀스팟룸 (Pin Spot Room)",
+   "kind": "light",
+   "z": 30.0,
+   "y": 18.3,
+   "x0": -2.0,
+   "x1": 2.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "2층 발코니 앞",
+   "kind": "light",
+   "z": 22.2,
+   "y": 7.62,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면 조명 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 9.0,
+   "y": 8.0,
+   "x0": -15.3,
+   "x1": -14.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면 조명 우 (Box Boom)",
+   "kind": "boom",
+   "z": 9.0,
+   "y": 8.0,
+   "x0": 14.9,
+   "x1": 15.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치배튼 No.80",
+   "kind": "fly",
+   "z": -16.083,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.79",
+   "kind": "fly",
+   "z": -15.808,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.78",
+   "kind": "fly",
+   "z": -15.557,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.77",
+   "kind": "fly",
+   "z": -15.305,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.76",
+   "kind": "fly",
+   "z": -14.997,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.75",
+   "kind": "fly",
+   "z": -14.692,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.74",
+   "kind": "fly",
+   "z": -14.407,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.73",
+   "kind": "fly",
+   "z": -14.092,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.72",
+   "kind": "fly",
+   "z": -13.797,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.71",
+   "kind": "fly",
+   "z": -13.499,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.70",
+   "kind": "fly",
+   "z": -13.194,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.69",
+   "kind": "fly",
+   "z": -12.899,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.68",
+   "kind": "fly",
+   "z": -12.601,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.67",
+   "kind": "fly",
+   "z": -12.3,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.66",
+   "kind": "fly",
+   "z": -12.001,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.65",
+   "kind": "fly",
+   "z": -11.806,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.64",
+   "kind": "fly",
+   "z": -11.607,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.63",
+   "kind": "fly",
+   "z": -11.402,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.62",
+   "kind": "fly",
+   "z": -11.203,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.61",
+   "kind": "fly",
+   "z": -11.004,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.60",
+   "kind": "fly",
+   "z": -10.805,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.59",
+   "kind": "fly",
+   "z": -10.613,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.58",
+   "kind": "fly",
+   "z": -10.408,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.57",
+   "kind": "fly",
+   "z": -10.215,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.56",
+   "kind": "fly",
+   "z": -10.007,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.55",
+   "kind": "fly",
+   "z": -9.805,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.54",
+   "kind": "fly",
+   "z": -9.609,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.53",
+   "kind": "fly",
+   "z": -9.42,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.52",
+   "kind": "fly",
+   "z": -9.221,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.51",
+   "kind": "fly",
+   "z": -9.009,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.50",
+   "kind": "fly",
+   "z": -8.718,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.49",
+   "kind": "fly",
+   "z": -8.512,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.48",
+   "kind": "fly",
+   "z": -8.313,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.47",
+   "kind": "fly",
+   "z": -8.125,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.46",
+   "kind": "fly",
+   "z": -7.916,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.45",
+   "kind": "fly",
+   "z": -7.717,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.44",
+   "kind": "fly",
+   "z": -7.525,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.43",
+   "kind": "fly",
+   "z": -7.319,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.42",
+   "kind": "fly",
+   "z": -7.134,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.41",
+   "kind": "fly",
+   "z": -6.892,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.40",
+   "kind": "fly",
+   "z": -6.723,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.39",
+   "kind": "fly",
+   "z": -6.521,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.38",
+   "kind": "fly",
+   "z": -6.325,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.37",
+   "kind": "fly",
+   "z": -6.123,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.36",
+   "kind": "fly",
+   "z": -5.918,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.35",
+   "kind": "fly",
+   "z": -5.719,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.34",
+   "kind": "fly",
+   "z": -5.431,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.33",
+   "kind": "fly",
+   "z": -5.278,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.32",
+   "kind": "fly",
+   "z": -5.136,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.31",
+   "kind": "fly",
+   "z": -4.987,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.30",
+   "kind": "fly",
+   "z": -4.838,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.29",
+   "kind": "fly",
+   "z": -4.679,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.28",
+   "kind": "fly",
+   "z": -4.529,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.27",
+   "kind": "fly",
+   "z": -4.377,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.26",
+   "kind": "fly",
+   "z": -4.225,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.25",
+   "kind": "fly",
+   "z": -4.085,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.24",
+   "kind": "fly",
+   "z": -3.93,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.23",
+   "kind": "fly",
+   "z": -3.781,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.22",
+   "kind": "fly",
+   "z": -3.641,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.21",
+   "kind": "fly",
+   "z": -3.489,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.20",
+   "kind": "fly",
+   "z": -3.337,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.19",
+   "kind": "fly",
+   "z": -3.184,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.18",
+   "kind": "fly",
+   "z": -3.038,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.17",
+   "kind": "fly",
+   "z": -2.886,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.16",
+   "kind": "fly",
+   "z": -2.74,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.15",
+   "kind": "fly",
+   "z": -2.584,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.14",
+   "kind": "fly",
+   "z": -2.439,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.13",
+   "kind": "fly",
+   "z": -2.157,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.12",
+   "kind": "fly",
+   "z": -1.991,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.11",
+   "kind": "fly",
+   "z": -1.836,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.10",
+   "kind": "fly",
+   "z": -1.7,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.9",
+   "kind": "fly",
+   "z": -1.534,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.8",
+   "kind": "fly",
+   "z": -1.395,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.7",
+   "kind": "fly",
+   "z": -1.236,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.6",
+   "kind": "fly",
+   "z": -1.09,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.5",
+   "kind": "fly",
+   "z": -0.948,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.4",
+   "kind": "fly",
+   "z": -0.792,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.3",
+   "kind": "fly",
+   "z": -0.653,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.2",
+   "kind": "fly",
+   "z": -0.5,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치배튼 No.1",
+   "kind": "fly",
+   "z": -0.355,
+   "y": 14.22,
+   "x0": -10.3,
+   "x1": 10.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 15.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 7.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Marumo MSM 805 1500W",
+   "c": 60,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four (19/26/36/50°)",
+   "c": 100,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 15-30",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Robert Juliat 710SX2 2kW",
+   "c": 30,
+   "k": "ers"
+  },
+  {
+   "t": "Follow Spot Ushio Supersol 3002S",
+   "c": 3,
+   "k": "follow"
+  }
+ ]
+}

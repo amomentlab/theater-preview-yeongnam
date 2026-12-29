@@ -1,0 +1,380 @@
+{
+ "id": "dalseo_arts_waryong",
+ "name": "달서아트센터 와룡홀 (Dalseo Arts Center Waryong Hall)",
+ "glb": "venues/dalseo_arts_waryong/dalseo_arts_waryong.glb",
+ "region": "대구 달서구",
+ "kind": "proscenium",
+ "seats_spec": 212,
+ "seats_built": 209,
+ "fixtures_built": 0,
+ "info": "달서아트센터 와룡홀 (Dalseo Arts Center Waryong Hall) — 조사(spec.json) 기반 자동 생성. 좌석 209석. ⚠️ 실측 아님. ⚠️ 가정 많음: 치수 도면은 DWG 뿐이라 무대·높이·단 높이는 배치도 비례와 사진으로 근사. 좌석 수와 무대장비 종류만 확정",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.4,
+ "screen": [
+  0,
+  2.2,
+  -4.0
+ ],
+ "dims": {
+  "name": "달서아트센터 와룡홀 (Dalseo Arts Center Waryong Hall)",
+  "stageW": 13.0,
+  "stageD": 8.0,
+  "stageH": 0.6,
+  "apronD": 0.0,
+  "proW": 10.7,
+  "proH": 6.0,
+  "houseW": 12.0,
+  "houseD": 15.5,
+  "ceilH": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222222",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#222222",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#eda463",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 14.0,
+ "hang_h": 14.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 15,
+ "sources": [
+  "refs/yr_hall.jpg (달서아트센터 누리집 와룡홀 좌석배치도 — 열 A~M·좌석 번호)",
+  "refs/와룡홀(무대).pdf (달서아트센터 «와룡홀 무대시설 LIST» 1쪽)",
+  "refs/yr01.jpg·yr02.jpg (누리집 객석 사진)",
+  "refs/달서아트센터_와룡홀_평단면도(update.2026.04).dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 209석 (spec seats_total=212)",
+  "라인셋 끌막1 x ±7.9 → -6.48~6.48 (무대 벽 안에서 끊음)",
+  "라인셋 끌막2 x ±7.9 → -6.48~6.48 (무대 벽 안에서 끊음)",
+  "라인셋 16개 (배튼 높이 [가정] 7.8m)",
+  "[가정] 조명봉 1 높이 없음 → 7.8m",
+  "[가정] 조명봉 2 높이 없음 → 7.8m",
+  "[가정] 조명봉 3 높이 없음 → 7.8m",
+  "[가정] 하늘막상단조명 Upper Horizont 높이 없음 → 7.8m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -0.893,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -2.373,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -4.84,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 Upper Horizont",
+   "kind": "light",
+   "z": -7.307,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대 조명봉 Apron Light Batten",
+   "kind": "light",
+   "z": 1.5,
+   "y": 7.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명봉 1 Ceiling Light Batten",
+   "kind": "light",
+   "z": 5.5,
+   "y": 7.5,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명봉 2 Ceiling Light Batten",
+   "kind": "light",
+   "z": 7.0,
+   "y": 7.8,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 7.8,
+   "x0": -6.48,
+   "x1": 6.48,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "x_clipped": [
+    -7.9,
+    7.9
+   ]
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -1.387,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -1.88,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -2.867,
+   "y": 7.8,
+   "x0": -6.48,
+   "x1": 6.48,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "x_clipped": [
+    -7.9,
+    7.9
+   ]
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -3.36,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -3.853,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "롤스크린",
+   "kind": "fly",
+   "z": -4.347,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -5.333,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -5.827,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "스크린",
+   "kind": "fly",
+   "z": -6.32,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "깃발봉 Flag",
+   "kind": "fly",
+   "z": -6.813,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "덮개막 Cover Curtain",
+   "kind": "fly",
+   "z": -7.8,
+   "y": 7.8,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 1.15,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 1.15,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

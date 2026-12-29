@@ -1,0 +1,279 @@
+{
+ "id": "haeundae_cc_goun",
+ "name": "해운대문화회관 고운홀 (Haeundae Cultural Center, Goun Hall)",
+ "glb": "venues/haeundae_cc_goun/haeundae_cc_goun.glb",
+ "region": "부산 해운대구",
+ "kind": "concert",
+ "seats_spec": 130,
+ "seats_built": 130,
+ "fixtures_built": 0,
+ "info": "해운대문화회관 고운홀 (Haeundae Cultural Center, Goun Hall) — 조사(spec.json) 기반 자동 생성. 좌석 130석. ⚠️ 실측 아님. ⚠️ 기술자료 PDF 없음 — 평면도(2026)·좌석배치도·2006 무대기계 단면만. 오각형 객석을 직사각형 벽으로, 비스듬한 옆 블록을 곧은 줄로 단순화. 무대 깊이는 평면 판독. 휠체어 3 을 좌석으로 셈",
+ "light_note": "조명: 보유 34대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 4.35,
+ "screen": [
+  0,
+  2.55,
+  -1.5
+ ],
+ "dims": {
+  "name": "해운대문화회관 고운홀 (Haeundae Cultural Center, Goun Hall)",
+  "stageW": 8.0,
+  "stageD": 3.0,
+  "stageH": 0.95,
+  "apronD": 0.0,
+  "proW": 8.0,
+  "proH": 5.5,
+  "houseW": 17.0,
+  "houseD": 9.8,
+  "ceilH": 5.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#857373",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#857373",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#8f7966",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a2c28",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 34,
+ "fit_depth": null,
+ "grid_h": 4.0,
+ "hang_h": 4.55,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 13,
+ "sources": [
+  "해운대문화회관 대관 http://www.haeundae.go.kr/culture/index.do?menuCd=DOM_000000906005001000",
+  "refs/hd_2_1.jpg (누리집 고운홀 좌석배치도)",
+  "refs/hd_고운홀평면도.pdf (해운대구 고운홀 평면도 2026-08 — 치수 22,888·8,000·11,000 → 21.5px/m@1x)",
+  "refs/hd_2_2.gif (2006 무대기계 단면 STAGE SECTION 1/100 + 장비 목록 — 그림 비례가 치수와 안 맞아 치수 글자만 씀)"
+ ],
+ "build_log": [
+  "좌석 생성 130석 (spec seats_total=130)",
+  "라인셋 6개 (배튼 높이 [가정] 4.55m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 34"
+ ],
+ "rig": [
+  {
+   "name": "보더라이트 배튼 (Border Light Batten)",
+   "kind": "light",
+   "z": -1.4,
+   "y": 4.55,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "서스펜션 라이트 배튼 (Suspension Light Batten)",
+   "kind": "light",
+   "z": -1.65,
+   "y": 4.55,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "호리존트 윗조명 (Upper Horizont Light)",
+   "kind": "light",
+   "z": -2.1,
+   "y": 4.55,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명봉 (Ceiling Light Batten)",
+   "kind": "light",
+   "z": 3.25,
+   "y": 5.2,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉 (Placard Batten)",
+   "kind": "fly",
+   "z": -1.25,
+   "y": 4.55,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 (Draw Curtain)",
+   "kind": "fly",
+   "z": -1.85,
+   "y": 4.55,
+   "x0": -4.75,
+   "x1": 4.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "롤 스크린 (Roll Screen)",
+   "kind": "fly",
+   "z": -2.3,
+   "y": 4.55,
+   "x0": -2.0,
+   "x1": 2.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "깃발봉 (Flag Batten)",
+   "kind": "fly",
+   "z": -2.5,
+   "y": 4.55,
+   "x0": -3.7,
+   "x1": 3.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "호리존트 가림막 (Horizont Cover Curtain)",
+   "kind": "fly",
+   "z": -2.65,
+   "y": 4.55,
+   "x0": -4.75,
+   "x1": 4.75,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "호리존트막 (Horizont Curtain)",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 4.55,
+   "x0": -3.5,
+   "x1": 3.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -3.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "IL 200W Border Light (×9 lamp)",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Fresnel 650W",
+   "c": 9,
+   "k": "fresnel"
+  },
+  {
+   "t": "HL 500W Upper Horizont",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Convex 1kW 8\"",
+   "c": 9,
+   "k": ""
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "id": "tongyeong_timf_blackbox",
+ "name": "통영국제음악당 블랙박스 (TIMF Black Box)",
+ "glb": "venues/tongyeong_timf_blackbox/tongyeong_timf_blackbox.glb",
+ "region": "경남 통영시",
+ "kind": "blackbox",
+ "seats_spec": 254,
+ "seats_built": 254,
+ "fixtures_built": 0,
+ "info": "통영국제음악당 블랙박스 (TIMF Black Box) — 조사(spec.json) 기반 자동 생성. 좌석 254석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.0,
+ "screen": [
+  0,
+  1.6,
+  -10.45
+ ],
+ "dims": {
+  "name": "통영국제음악당 블랙박스 (TIMF Black Box)",
+  "stageW": 19.9,
+  "stageD": 20.9,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 19.9,
+  "proH": 12.6,
+  "houseW": 12.96,
+  "houseD": 10.8,
+  "ceilH": 12.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 12.6,
+ "hang_h": 11.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 6,
+ "sources": [
+  "refs/unzip/블랙박스 평면도_Ver 1.1.pdf (벡터, 기둥 간격 7,200/6,000/7,200 = 405px(0.5배) → 19.85px/m, 객석 «12960(254석)»·열 간격 «900»)",
+  "refs/unzip/블랙박스 단면도 Ver 1.0.pdf (벡터, 가로 «19200» = 365px(0.5배) → 19.0px/m)",
+  "refs/unzip/블랙박스 Batten 배열.pdf",
+  "refs/site_Blackbox_좌석배치도.pdf",
+  "refs/site_seat-02.pdf (내려받은 파일이 403 오류 페이지 — 못 읽음)",
+  "refs/unzip/무대시설악기장비목록.xls",
+  "https://www.timf.org/kr/sub/space/music_blackbox.asp"
+ ],
+ "build_log": [
+  "좌석 생성 254석 (spec seats_total=254)",
+  "라인셋 12개 (배튼 높이 [가정] 8.2m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "BATTEN 8 조명",
+   "kind": "light",
+   "z": -8.95,
+   "y": 11.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BATTEN 5 조명",
+   "kind": "light",
+   "z": -5.63,
+   "y": 11.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BATTEN 2 조명",
+   "kind": "light",
+   "z": -3.68,
+   "y": 11.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "BATTEN 9",
+   "kind": "fly",
+   "z": -10.37,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 7",
+   "kind": "fly",
+   "z": -7.63,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 6",
+   "kind": "fly",
+   "z": -7.0,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 4",
+   "kind": "fly",
+   "z": -5.0,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 3",
+   "kind": "fly",
+   "z": -4.37,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 1",
+   "kind": "fly",
+   "z": -2.63,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 10",
+   "kind": "fly",
+   "z": -1.16,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "BATTEN 11",
+   "kind": "fly",
+   "z": -0.53,
+   "y": 8.2,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -20.9,
+  "wall_z": 0.0,
+  "note": "",
+  "L": null,
+  "R": null,
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

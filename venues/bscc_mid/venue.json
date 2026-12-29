@@ -1,0 +1,566 @@
+{
+ "id": "bscc_mid",
+ "name": "부산문화회관 중극장 (Busan Cultural Center Medium Theater)",
+ "glb": "venues/bscc_mid/bscc_mid.glb",
+ "region": "부산 남구",
+ "kind": "proscenium",
+ "seats_spec": 783,
+ "seats_built": 775,
+ "fixtures_built": 0,
+ "info": "부산문화회관 중극장 (Busan Cultural Center Medium Theater) — 조사(spec.json) 기반 자동 생성. 좌석 775석. ⚠️ 실측 아님. ⚠️ 단면도가 무대만 그려 객석 경사(1층)는 가정, 2층은 평면·단면이 없어 위치·높이·구역 x 전부 가정. 평면도의 1층은 10열(좌석도는 12열) — 11·12열은 가로통로 자리에 놓음. 휠체어 8 미작도. 그리드 높이는 도면(21.0)과 기술정보(22.6)가 달라 기술정보를 씀",
+ "light_note": "조명: 보유 209대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.5300000000000002,
+  -5.575
+ ],
+ "dims": {
+  "name": "부산문화회관 중극장 (Busan Cultural Center Medium Theater)",
+  "stageW": 38.3,
+  "stageD": 11.15,
+  "stageH": 0.93,
+  "apronD": 3.7,
+  "proW": 16.0,
+  "proH": 8.0,
+  "houseW": 33.0,
+  "houseD": 20.0,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a25d5d",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#a25d5d",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#94795e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cbc3b6",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b08a62",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f57",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a3030",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 209,
+ "fit_depth": null,
+ "grid_h": 22.6,
+ "hang_h": 19.93,
+ "assumed_keys": [],
+ "assumption_count": 19,
+ "sources": [
+  "부산문화회관 대관안내 https://www.bscc.or.kr/06_intro/?mcode=0406050100",
+  "refs/91433_중극장 무대기술정보(ver.202612).pdf (2026.12판, 표지 2026.09)",
+  "refs/91434_중극장_무대단면도.pdf (A3 1/120, 벡터 판독 16.73pt/m — 세로 치수 3,000 = 50.2pt, 면막 440·하늘막 9,500 과 맞음. 영점선 page x 411.74, 무대 바닥 page y 527.1)",
+  "refs/91435_중극장_무대평면도.pdf (벡터 판독 12.18pt/m — 프로시니엄 16,000 = 193.5pt·뒷벽 11,150 과 맞음. 영점선 page y 261.3, 중심선 x 343.6)",
+  "refs/91440_좌석배치도_중극장.xlsx"
+ ],
+ "build_log": [
+  "좌석 생성 775석 (spec seats_total=783)",
+  "라인셋 21개 (배튼 높이 [가정] 10.13m)",
+  "[가정] 조명봉 1 (고장·사용불가) 높이 없음 → 10.13m",
+  "[가정] 조명봉 2 높이 없음 → 10.13m",
+  "[가정] 조명봉 3 높이 없음 → 10.13m",
+  "[가정] 하늘막 조명 높이 없음 → 10.13m",
+  "[가정] 장치봉 3 위 LX1 (현재 1번 조명 걸이) 높이 없음 → 10.13m",
+  "[가정] 전면 조명봉 1 (#1 Proscenium Light Batten) 높이 없음 → 10.13m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 209"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1 (고장·사용불가)",
+   "kind": "light",
+   "z": -1.77,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.55,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -7.27,
+   "y": 10.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막 조명",
+   "kind": "light",
+   "z": -7.87,
+   "y": 10.13,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 3 위 LX1 (현재 1번 조명 걸이)",
+   "kind": "light",
+   "z": -1.37,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "전면 조명봉 1 (#1 Proscenium Light Batten)",
+   "kind": "light",
+   "z": 0.1,
+   "y": 10.13,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 투광 (Ceiling)",
+   "kind": "light",
+   "z": 9.0,
+   "y": 12.5,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "발코니 난간 (Balcony)",
+   "kind": "light",
+   "z": 15.4,
+   "y": 6.6,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "박스붐 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 7.0,
+   "y": 5.0,
+   "x0": -12.6,
+   "x1": -12.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "박스붐 우 (Box Boom)",
+   "kind": "boom",
+   "z": 7.0,
+   "y": 5.0,
+   "x0": 12.2,
+   "x1": 12.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.44,
+   "y": 10.13,
+   "x0": -8.9,
+   "x1": 8.9,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -0.77,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -1.07,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -2.17,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -2.47,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -3.06,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "천장음향반사판",
+   "kind": "fly",
+   "z": -3.4,
+   "y": 10.13,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8",
+   "kind": "fly",
+   "z": -4.13,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9",
+   "kind": "fly",
+   "z": -4.92,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10",
+   "kind": "fly",
+   "z": -5.17,
+   "y": 10.13,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11",
+   "kind": "fly",
+   "z": -5.42,
+   "y": 10.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12",
+   "kind": "fly",
+   "z": -5.68,
+   "y": 10.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13",
+   "kind": "fly",
+   "z": -5.97,
+   "y": 10.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 14",
+   "kind": "fly",
+   "z": -6.38,
+   "y": 10.13,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "정면음향반사판",
+   "kind": "fly",
+   "z": -6.88,
+   "y": 10.13,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 15",
+   "kind": "fly",
+   "z": -8.62,
+   "y": 10.13,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 16",
+   "kind": "fly",
+   "z": -8.92,
+   "y": 10.13,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막 흑",
+   "kind": "fly",
+   "z": -9.22,
+   "y": 10.13,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막 백",
+   "kind": "fly",
+   "z": -9.47,
+   "y": 10.13,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.15,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 11.15,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 11.15,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED Moving Spot ACME XA-600",
+   "c": 10,
+   "k": ""
+  },
+  {
+   "t": "LED Moving Beam ROBE Spider",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Fresnel S4 750W",
+   "c": 36,
+   "k": "fresnel"
+  },
+  {
+   "t": "Plano Convex 1.5kW",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "ERS Source Four 10°",
+   "c": 4,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 19°",
+   "c": 2,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 26°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 36°",
+   "c": 22,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four 50°",
+   "c": 8,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 15-30",
+   "c": 40,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64 CP61/62",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "CYC Pixbar 830",
+   "c": 12,
+   "k": "cyc"
+  },
+  {
+   "t": "Strobe Atomic 3000",
+   "c": 1,
+   "k": ""
+  },
+  {
+   "t": "Follow Spot",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

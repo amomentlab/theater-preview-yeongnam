@@ -1,0 +1,761 @@
+{
+ "id": "sohyang_theater",
+ "name": "소향씨어터 우리은행홀",
+ "glb": "venues/sohyang_theater/sohyang_theater.glb",
+ "region": "부산 해운대구",
+ "kind": "proscenium",
+ "seats_spec": 1134,
+ "seats_built": 1134,
+ "fixtures_built": 0,
+ "info": "소향씨어터 우리은행홀 — 조사(spec.json) 기반 자동 생성. 좌석 1134석. ⚠️ 실측 아님. ⚠️ 피트 73석은 가정(누리집 총수와 도면 합의 차). 객석 양옆 꺾은열을 원호로 근사. 조명기 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 17.9,
+ "screen": [
+  0,
+  2.22,
+  -9.25
+ ],
+ "dims": {
+  "name": "소향씨어터 우리은행홀",
+  "stageW": 27.9,
+  "stageD": 18.5,
+  "stageH": 0.62,
+  "apronD": 0.18,
+  "proW": 18.0,
+  "proH": 10.0,
+  "houseW": 26.5,
+  "houseD": 28.6,
+  "ceilH": 18.5,
+  "stageX": [
+   -15.3,
+   12.6
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684f4f",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#684f4f",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a2a26",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2626",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff3944",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#2a2020",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 25.4,
+ "hang_h": 24.62,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 62,
+ "sources": [
+  "소향씨어터 대관 https://sohyangtheater.co.kr/rental/facility",
+  "refs/unzip/소향씨어터 1F 객석 도면.pdf (Wenger 2012 MAIN FLOOR, «TOTAL FIXED AUDIENCE SEATS: 699»)",
+  "refs/unzip/소향씨어터 2F 객석 도면.pdf (Wenger 2012 BALCONY, «TOTAL FIXED AUDIENCE SEATS: 362»)",
+  "refs/unzip/소향씨어터단면도.pdf (단면 — 15.3pt/m: EL ±0~+26,200 = 403pt, Y14~Y13 14,950 으로 맞춤. Y13 = 프로시니엄 벽 page x 486)",
+  "refs/unzip/소향씨어터평면도.pdf (무대 평면 — 14.98pt/m: Y14~Y13 14,950 = 223.9pt)",
+  "refs/unzip/250413 소향씨어터평면도(수정).pdf (2025 수정 평면 — 14.125pt/m: X2~X3 10,000)",
+  "refs/unzip/소향씨어터 조명 회로도.pdf (LIGHTING CIRCUIT PLAN, 576회로)",
+  "refs/unzip/*.dwg 3 (못 읽음)"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -15.3 ~ 12.6 (프로시니엄 18.0 + 하수 6.3 / 상수 3.6)",
+  "앞무대 무대 높이 부분 0.0m 까지(apron_raised_depth) · 0.0~0.18 은 객석 높이(피트 내린 상태)",
+  "좌석 생성 1134석 (spec seats_total=1134)",
+  "라인셋 47개 (배튼 높이 [가정] 11.82m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "천장 조명 1 (No.1 Ceiling)",
+   "kind": "light",
+   "z": 10.27,
+   "y": 15.0,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 조명 2 (No.2 Ceiling)",
+   "kind": "light",
+   "z": 19.1,
+   "y": 17.5,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "발코니 조명 (Balcony Light)",
+   "kind": "light",
+   "z": 16.9,
+   "y": 6.9,
+   "x0": -11.0,
+   "x1": 11.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞 옆 조명 좌 (Front Side L)",
+   "kind": "boom",
+   "z": 1.6,
+   "y": 4.0,
+   "x0": -11.6,
+   "x1": -11.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞 옆 조명 우 (Front Side R)",
+   "kind": "boom",
+   "z": 1.6,
+   "y": 4.0,
+   "x0": 11.2,
+   "x1": 11.6,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4층 갤러리 좌 (4F Gallery L)",
+   "kind": "light",
+   "z": -8.0,
+   "y": 13.1,
+   "x0": -15.0,
+   "x1": -13.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "4층 갤러리 우 (4F Gallery R)",
+   "kind": "light",
+   "z": -8.0,
+   "y": 13.1,
+   "x0": 11.4,
+   "x1": 12.4,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "Proscenium Board (Head",
+   "kind": "fly",
+   "z": -0.53,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "Proscenium Board (Side)",
+   "kind": "fly",
+   "z": -0.79,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.1 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -1.05,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "House Curtain",
+   "kind": "fly",
+   "z": -1.39,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.2 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -1.73,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.3 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -2.03,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.4 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -2.33,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.5 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -2.62,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.6 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -2.94,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.7 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -3.22,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.8 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -3.52,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.9 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -3.82,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.10 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -4.14,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.11 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -4.43,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.12 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -4.73,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.13 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -5.03,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.14 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -5.33,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.15 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -5.62,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.16 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -5.93,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.17 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -6.23,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.18 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -6.53,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.19 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -6.83,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.20 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -7.14,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.21 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -7.42,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.22 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -7.73,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.23 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -8.01,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.24 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -8.32,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.25 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -8.63,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.26 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -8.94,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.27 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -9.22,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.28 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -9.53,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.29 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -9.82,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.30 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -10.14,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.31 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -10.42,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.32 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -10.74,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.33 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -11.03,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.34 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -11.34,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.35 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -11.63,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.36 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -11.93,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.37 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -12.24,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.38 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -12.53,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.39 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -12.83,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.40 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -13.29,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.41 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -13.79,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.42 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -14.42,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.43 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -14.97,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "No.44 장치봉 (Fly Set Batten)",
+   "kind": "fly",
+   "z": -15.52,
+   "y": 11.82,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.3,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.6,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

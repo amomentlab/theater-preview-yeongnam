@@ -1,0 +1,571 @@
+{
+ "id": "geumjeong_geumbit",
+ "name": "금정문화회관 금빛누리홀 (대공연장)",
+ "glb": "venues/geumjeong_geumbit/geumjeong_geumbit.glb",
+ "region": "부산 금정구",
+ "kind": "proscenium",
+ "seats_spec": 880,
+ "seats_built": 874,
+ "fixtures_built": 0,
+ "info": "금정문화회관 금빛누리홀 (대공연장) — 조사(spec.json) 기반 자동 생성. 좌석 874석. ⚠️ 실측 아님. ⚠️ ⚠️ 가정 많음 — 객석 단면이 없어 1·2층 높이·2층 위치는 가정. 프로시니엄 폭은 머리막 폭(16). 조명기 목록 없음",
+ "light_note": "조명: 보유 8대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 12.4,
+ "screen": [
+  0,
+  2.6,
+  -7.25
+ ],
+ "dims": {
+  "name": "금정문화회관 금빛누리홀 (대공연장)",
+  "stageW": 34.0,
+  "stageD": 14.5,
+  "stageH": 1.0,
+  "apronD": 1.25,
+  "proW": 16.0,
+  "proH": 8.0,
+  "houseW": 24.4,
+  "houseD": 21.7,
+  "ceilH": 13.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#855d61",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#855d61",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#7a5a40",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc4b0",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2a2a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a2c28",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 8,
+ "fit_depth": null,
+ "grid_h": 20.05,
+ "hang_h": 20.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 24,
+ "sources": [
+  "금정문화회관 대관 https://art.geumjeong.go.kr/sub/template.asp?midx=120",
+  "refs/gj_seat_s1_6_img01(2020-1).jpg (1층 좌석배치도)",
+  "refs/gj_seat_s1_6_img02(2020-1).jpg (2층 좌석배치도)",
+  "refs/gj_stage_sectionaldrawing.pdf (대공연장 무대장치 단면도 2020.12 — 무대만, 객석 없음. 28.2px/m: 치수 «20,050»(무대~그리드) = 565px 로 맞춤)",
+  "refs/gj_stage_floorplan.pdf (대공연장 무대장치 평면도 2020.12 — 무대 가운데 1m 눈금 0~13, 28.2px/m, 영점(눈금 0) page y 525)",
+  "refs/gj_stage_skilldata.pdf (금빛누리홀 무대기계 현황 45항목)",
+  "refs/gj_stage_technical_information.hwp (무대기술 자료)",
+  "refs/gj_geum_evacuation_plan01·03.png (피난안내도)",
+  "refs/unzip/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 874석 (spec seats_total=880)",
+  "라인셋 24개 (배튼 높이 [가정] 10.2m)",
+  "[가정] 에이프런 조명봉 (Apron Light Batten) 높이 없음 → 10.2m",
+  "[가정] 조명봉 1 (Light Batten #1) 높이 없음 → 10.2m",
+  "[가정] 조명봉 2 (Light Batten #2) 높이 없음 → 10.2m",
+  "[가정] 조명봉 3 (Light Batten #3) 높이 없음 → 10.2m",
+  "[가정] 조명봉 4 (Light Batten #4) 높이 없음 → 10.2m",
+  "[가정] 하늘막 상부조명 (Upper Light Batten) 높이 없음 → 10.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 8"
+ ],
+ "rig": [
+  {
+   "name": "에이프런 조명봉 (Apron Light Batten)",
+   "kind": "light",
+   "z": 1.03,
+   "y": 10.2,
+   "x0": -6.5,
+   "x1": 6.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1 (Light Batten #1)",
+   "kind": "light",
+   "z": -2.16,
+   "y": 10.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2 (Light Batten #2)",
+   "kind": "light",
+   "z": -5.21,
+   "y": 10.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3 (Light Batten #3)",
+   "kind": "light",
+   "z": -8.09,
+   "y": 10.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 4 (Light Batten #4)",
+   "kind": "light",
+   "z": -11.06,
+   "y": 10.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막 상부조명 (Upper Light Batten)",
+   "kind": "light",
+   "z": -11.74,
+   "y": 10.2,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 1 (Tower Light)",
+   "kind": "boom",
+   "z": -1.5,
+   "y": 4.0,
+   "x0": -8.6,
+   "x1": -8.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 2 (Tower Light)",
+   "kind": "boom",
+   "z": -1.5,
+   "y": 4.0,
+   "x0": 8.2,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 3 (Tower Light)",
+   "kind": "boom",
+   "z": -5.0,
+   "y": 4.0,
+   "x0": -8.6,
+   "x1": -8.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 4 (Tower Light)",
+   "kind": "boom",
+   "z": -5.0,
+   "y": 4.0,
+   "x0": 8.2,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 5 (Tower Light)",
+   "kind": "boom",
+   "z": -8.5,
+   "y": 4.0,
+   "x0": -8.6,
+   "x1": -8.2,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "타워라이트 6 (Tower Light)",
+   "kind": "boom",
+   "z": -8.5,
+   "y": 4.0,
+   "x0": 8.2,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "면막 (Main Curtain)",
+   "kind": "fly",
+   "z": -0.53,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -0.92,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2 (수동 다리막 5M)",
+   "kind": "fly",
+   "z": -1.1,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11 (H/C)",
+   "kind": "fly",
+   "z": -1.74,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -2.62,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1 (Draw Curtain #1)",
+   "kind": "fly",
+   "z": -3.97,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -4.29,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -4.5,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12 (H/C)",
+   "kind": "fly",
+   "z": -4.75,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -5.57,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13 (H/C)",
+   "kind": "fly",
+   "z": -6.1,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2 (Draw Curtain #2)",
+   "kind": "fly",
+   "z": -6.38,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -6.77,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8",
+   "kind": "fly",
+   "z": -8.65,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 14",
+   "kind": "fly",
+   "z": -8.94,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3 (Draw Curtain #3)",
+   "kind": "fly",
+   "z": -9.11,
+   "y": 10.2,
+   "x0": -10.0,
+   "x1": 10.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "스크린 (Screen)",
+   "kind": "fly",
+   "z": -9.54,
+   "y": 10.2,
+   "x0": -7.4,
+   "x1": 7.4,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9",
+   "kind": "fly",
+   "z": -10.39,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 15 (H/C)",
+   "kind": "fly",
+   "z": -10.74,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10",
+   "kind": "fly",
+   "z": -12.2,
+   "y": 10.2,
+   "x0": -8.5,
+   "x1": 8.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 4 (Draw Curtain #4)",
+   "kind": "fly",
+   "z": -12.62,
+   "y": 10.2,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막 검정 (Horizont B)",
+   "kind": "fly",
+   "z": -12.94,
+   "y": 10.2,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막 흰색 (Horizont W)",
+   "kind": "fly",
+   "z": -13.16,
+   "y": 10.2,
+   "x0": -8.3,
+   "x1": 8.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -14.5,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 9.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 9.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [
+   "장치봉 2 (수동 다리막 5M)"
+  ],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Follow Spot",
+   "c": 2,
+   "k": "follow"
+  },
+  {
+   "t": "Tower Light set",
+   "c": 6,
+   "k": ""
+  }
+ ]
+}

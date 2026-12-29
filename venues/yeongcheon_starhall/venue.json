@@ -1,0 +1,442 @@
+{
+ "id": "yeongcheon_starhall",
+ "name": "영천시민회관 스타홀 (Yeongcheon Citizen Hall Star Hall)",
+ "glb": "venues/yeongcheon_starhall/yeongcheon_starhall.glb",
+ "region": "경북 영천시",
+ "kind": "proscenium",
+ "seats_spec": 791,
+ "seats_built": 791,
+ "fixtures_built": 0,
+ "info": "영천시민회관 스타홀 (Yeongcheon Citizen Hall Star Hall) — 조사(spec.json) 기반 자동 생성. 좌석 791석. ⚠️ 실측 아님. ⚠️ 좌석 배치는 누리집 도식(축척 없음, 흐림)을 세어 공식 합계에 맞춘 근사. 객석 폭은 도식 비례 추정. 2층 말굽 팔은 호로 근사",
+ "light_note": "조명: 보유 249대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 9.9,
+ "screen": [
+  0,
+  2.505,
+  -3.938
+ ],
+ "dims": {
+  "name": "영천시민회관 스타홀 (Yeongcheon Citizen Hall Star Hall)",
+  "stageW": 26.48,
+  "stageD": 7.88,
+  "stageH": 0.91,
+  "apronD": 2.96,
+  "proW": 14.36,
+  "proH": 5.46,
+  "houseW": 24.0,
+  "houseD": 21.2,
+  "ceilH": 10.5,
+  "stageX": [
+   -14.78,
+   11.7
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4636",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 249,
+ "fit_depth": 7.846,
+ "grid_h": 14.1,
+ "hang_h": 14.04,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 8,
+ "sources": [
+  "refs/web/누리집_1층평면도.png (영천시민회관 누리집 시설안내 «영천시민회관 평면도» 첨부 https://ycac.yc.go.kr/intro/intro_03.html — «객석(1층 584석)» 도식, 축척 없음)",
+  "refs/web/누리집_2층평면도.png (같은 첨부 «객석(2층 207석)»)",
+  "refs/kocacadb_filePutCrossSect_YEONGCHEON-ST-S-A2.pdf (단면 1/100 — 라인셋 번호 19개로 축척 17.73pt/m·영점선 x760.4pt, 잔차 0.9pt)",
+  "refs/kocacadb_filePutFloorplan_YEONGCHEON-ST-G-A2.pdf (평면 — 객석은 무대 앞 곡선만)",
+  "refs/kocacadb_report_ALL.json (극장DB)",
+  "refs/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -14.78 ~ 11.7 (프로시니엄 14.362 + 하수 7.6 / 상수 4.52)",
+  "좌석 생성 791석 (spec seats_total=791)",
+  "라인셋 19개 (배튼 높이 [가정] 7.56m)",
+  "[가정] 보더라이트 1 높이 없음 → 7.56m",
+  "[가정] 조명봉 1 높이 없음 → 7.56m",
+  "[가정] 보더라이트2 + 머리막 3 높이 없음 → 7.56m",
+  "[가정] 조명봉 2 높이 없음 → 7.56m",
+  "[가정] 조명봉 3 높이 없음 → 7.56m",
+  "[가정] 하늘막상단조명 + 머리막 4 높이 없음 → 7.56m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 249"
+ ],
+ "rig": [
+  {
+   "name": "보더라이트 1",
+   "kind": "light",
+   "z": -0.892,
+   "y": 7.56,
+   "x0": -7.33,
+   "x1": 7.33,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.935,
+   "y": 7.56,
+   "x0": -7.27,
+   "x1": 7.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "보더라이트2 + 머리막 3",
+   "kind": "light",
+   "z": -4.12,
+   "y": 7.56,
+   "x0": -7.3,
+   "x1": 7.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.544,
+   "y": 7.56,
+   "x0": -7.26,
+   "x1": 7.26,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -5.33,
+   "y": 7.56,
+   "x0": -7.27,
+   "x1": 7.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막 4",
+   "kind": "light",
+   "z": -6.758,
+   "y": 7.56,
+   "x0": -7.27,
+   "x1": 7.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 Ceiling Room",
+   "kind": "light",
+   "z": 11.8,
+   "y": 10.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 Box Boom",
+   "kind": "boom",
+   "z": 7.7,
+   "y": 6.4,
+   "x0": -10.5,
+   "x1": 10.5,
+   "assumed": true,
+   "count": null,
+   "y_range": [
+    5.0,
+    7.8
+   ],
+   "count_assumed": false
+  },
+  {
+   "name": "현수막봉",
+   "kind": "fly",
+   "z": -0.356,
+   "y": 7.56,
+   "x0": -6.755,
+   "x1": 6.755,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 0",
+   "kind": "fly",
+   "z": -0.617,
+   "y": 7.56,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막 1",
+   "kind": "fly",
+   "z": -1.597,
+   "y": 7.56,
+   "x0": -6.755,
+   "x1": 6.755,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -2.331,
+   "y": 7.56,
+   "x0": -6.775,
+   "x1": 6.775,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막 2",
+   "kind": "fly",
+   "z": -2.642,
+   "y": 7.56,
+   "x0": -3.44,
+   "x1": 3.44,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1 + 머리막 2",
+   "kind": "fly",
+   "z": -3.393,
+   "y": 7.56,
+   "x0": -9.335,
+   "x1": 9.335,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -3.746,
+   "y": 7.56,
+   "x0": -6.77,
+   "x1": 6.77,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -4.951,
+   "y": 7.56,
+   "x0": -7.27,
+   "x1": 7.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -6.061,
+   "y": 7.56,
+   "x0": -7.27,
+   "x1": 7.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "태극기봉",
+   "kind": "fly",
+   "z": -7.113,
+   "y": 7.56,
+   "x0": -6.685,
+   "x1": 6.685,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -7.394,
+   "y": 7.56,
+   "x0": -7.25,
+   "x1": 7.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -7.544,
+   "y": 7.56,
+   "x0": -9.31,
+   "x1": 9.31,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막",
+   "kind": "fly",
+   "z": -7.846,
+   "y": 7.56,
+   "x0": -7.195,
+   "x1": 7.195,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -7.846,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 7.6,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.52,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Plano Convex Spotlight — Spotlight / Vario12 1200W",
+   "c": 130,
+   "k": ""
+  },
+  {
+   "t": "ERS Zoom — Spotlight / Evo 12H ZS 1200W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "CYC. Light — - / Upper Horizont Light 500W",
+   "c": 40,
+   "k": "cyc"
+  },
+  {
+   "t": "CYC. Light — - / Lower Horizont Light 200W",
+   "c": 54,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light — JB Lighting / VARI Scan P6 575W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight — Ushio / Xebex 1008SR 1000W",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Strobe — Opti / Terrastrobe",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

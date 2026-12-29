@@ -1,0 +1,541 @@
+{
+ "id": "haeundae_cc_haeun",
+ "name": "해운대문화회관 해운홀 (Haeundae Cultural Center, Haeun Hall)",
+ "glb": "venues/haeundae_cc_haeun/haeundae_cc_haeun.glb",
+ "region": "부산 해운대구",
+ "kind": "proscenium",
+ "seats_spec": 458,
+ "seats_built": 453,
+ "fixtures_built": 0,
+ "info": "해운대문화회관 해운홀 (Haeundae Cultural Center, Haeun Hall) — 조사(spec.json) 기반 자동 생성. 좌석 453석. ⚠️ 실측 아님. ⚠️ 1층 좌석배치도(302)와 kocacadb(290) 사이 12석 차이를 나 구역 11열로 맞춤. 배치도는 부채꼴이지만 곧은 열로 단순화. 휠체어 5 미작도. 장치봉 상한고 5.6m",
+ "light_note": "조명: 보유 246대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 13.4,
+ "screen": [
+  0,
+  2.56,
+  -4.145
+ ],
+ "dims": {
+  "name": "해운대문화회관 해운홀 (Haeundae Cultural Center, Haeun Hall)",
+  "stageW": 18.79,
+  "stageD": 8.29,
+  "stageH": 0.96,
+  "apronD": 2.95,
+  "proW": 11.36,
+  "proH": 6.97,
+  "houseW": 18.6,
+  "houseD": 19.35,
+  "ceilH": 14.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#8c6861",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#8c6861",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#a46c4b",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#cfc6b8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#a44e36",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f5b",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a2c28",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 246,
+ "fit_depth": null,
+ "grid_h": 20.4,
+ "hang_h": 6.56,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 27,
+ "sources": [
+  "해운대문화회관 대관 http://www.haeundae.go.kr/culture/index.do?menuCd=DOM_000000906005001000",
+  "refs/r12_kocacadb_report_ALL.json (kocacadb 극장기술정보, 2021)",
+  "refs/r12_kocacadb_HAEUNDAE-H-S.pdf (단면 2021, 1/100 A2 → 20.16pt/m: 라인셋 표식 01(0.1)·24(6.865) 위치로 맞춤, 영점선 page x 724.3, 무대 바닥 page y 744)",
+  "refs/r12_kocacadb_HAEUNDAE-H-G.pdf (평면, 같은 축척)",
+  "refs/hd_1_1.jpg (누리집 좌석배치도 1층·2층)",
+  "refs/hd_1_2.gif (옛 단면도 — 1층 307·2층 188, 참고만)",
+  "refs/hd_해운대문화회관해운홀_평면도.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 453석 (spec seats_total=458)",
+  "라인셋 13개 (배튼 높이 [가정] 6.56m)",
+  "[가정] 앞무대조명 (Apron Light) 높이 없음 → 6.56m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 246"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -1.255,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -3.665,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -5.135,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명 + 머리막 3",
+   "kind": "light",
+   "z": -5.515,
+   "y": 6.56,
+   "x0": -6.29,
+   "x1": 6.29,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 (Ceiling Light Batten)",
+   "kind": "light",
+   "z": 16.92,
+   "y": 13.5,
+   "x0": -2.5,
+   "x1": 2.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 (Ceiling Room)",
+   "kind": "light",
+   "z": 13.8,
+   "y": 13.0,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 6.4,
+   "y": 6.5,
+   "x0": -9.2,
+   "x1": -8.8,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 우 (Box Boom)",
+   "kind": "boom",
+   "z": 6.4,
+   "y": 6.5,
+   "x0": 8.8,
+   "x1": 9.2,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "발코니 조명 (Balcony Rail)",
+   "kind": "light",
+   "z": 11.0,
+   "y": 6.96,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "앞무대조명 (Apron Light)",
+   "kind": "light",
+   "z": 1.23,
+   "y": 6.56,
+   "x0": -6.28,
+   "x1": 6.28,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 1",
+   "kind": "boom",
+   "z": -1.35,
+   "y": 4.0,
+   "x0": 5.9,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 2",
+   "kind": "boom",
+   "z": -1.31,
+   "y": 4.0,
+   "x0": -6.3,
+   "x1": -5.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 3",
+   "kind": "boom",
+   "z": -3.68,
+   "y": 4.0,
+   "x0": 5.9,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 4",
+   "kind": "boom",
+   "z": -3.64,
+   "y": 4.0,
+   "x0": -6.3,
+   "x1": -5.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 5",
+   "kind": "boom",
+   "z": -5.82,
+   "y": 4.0,
+   "x0": 5.9,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명사다리 6",
+   "kind": "boom",
+   "z": -5.83,
+   "y": 4.0,
+   "x0": -6.3,
+   "x1": -5.9,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.1,
+   "y": 6.56,
+   "x0": -5.885,
+   "x1": 5.885,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -0.56,
+   "y": 6.56,
+   "x0": -6.86,
+   "x1": 6.86,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "머리막 1",
+   "kind": "fly",
+   "z": -0.895,
+   "y": 6.56,
+   "x0": -6.265,
+   "x1": 6.265,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -1.625,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -2.705,
+   "y": 6.56,
+   "x0": -7.37,
+   "x1": 7.37,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -2.95,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "머리막 2",
+   "kind": "fly",
+   "z": -3.315,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -4.005,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -4.875,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 3",
+   "kind": "fly",
+   "z": -6.2,
+   "y": 6.56,
+   "x0": -7.41,
+   "x1": 7.41,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -6.46,
+   "y": 6.56,
+   "x0": -6.27,
+   "x1": 6.27,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막",
+   "kind": "fly",
+   "z": -6.67,
+   "y": 6.56,
+   "x0": -6.52,
+   "x1": 6.52,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정하늘막",
+   "kind": "fly",
+   "z": -6.865,
+   "y": 6.56,
+   "x0": -6.51,
+   "x1": 6.51,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.29,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 3.7,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.73,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel",
+   "c": 96,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom",
+   "c": 34,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 20,
+   "k": "par"
+  },
+  {
+   "t": "CYC Light",
+   "c": 40,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Robe MegaPointe",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Moving BSW",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Moving F-500",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "Moving LED Wash",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "Follow Spot (San-Ei KSX-2000·Robe Esprite)",
+   "c": 2,
+   "k": "follow"
+  }
+ ]
+}

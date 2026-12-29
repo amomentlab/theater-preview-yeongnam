@@ -1,0 +1,364 @@
+{
+ "id": "changwon_315_small",
+ "name": "3·15아트센터 소극장 (3·15 Art Center Small Theater)",
+ "glb": "venues/changwon_315_small/changwon_315_small.glb",
+ "region": "경남 창원시 마산회원구",
+ "kind": "proscenium",
+ "seats_spec": 455,
+ "seats_built": 455,
+ "fixtures_built": 0,
+ "info": "3·15아트센터 소극장 (3·15 Art Center Small Theater) — 조사(spec.json) 기반 자동 생성. 좌석 455석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.5,
+  -5.7
+ ],
+ "dims": {
+  "name": "3·15아트센터 소극장 (3·15 Art Center Small Theater)",
+  "stageW": 26.25,
+  "stageD": 11.4,
+  "stageH": 0.9,
+  "apronD": 1.0,
+  "proW": 15.0,
+  "proH": 6.6,
+  "houseW": 16.0,
+  "houseD": 25.2,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 15.0,
+ "hang_h": 14.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 38,
+ "sources": [
+  "refs/cwcf_315아트센터_소극장_무대기계현황_2018.pdf",
+  "refs/cwcf_315아트센터_소극장_무대배치도_2018.pdf (래스터 평면 — «무대폭 26250 · 무대깊이 11400 · P.A.W 15000 · P.A.H 6600»)",
+  "refs/cwcf_315아트센터_소극장_Fly_Batten_List_2018.pdf",
+  "refs/cwcf_315아트센터_소극장_좌석배치도2023.xls (줄별 좌석 번호 셀: 앞 10줄 230 + 휠체어줄 7 + 뒤 12줄 218 = 455)",
+  "refs/cwcf_315아트센터_소극장_소공연장단면.dwg (열지 못함)",
+  "https://www.cwcf.or.kr/rental/rental_315art_2.asp"
+ ],
+ "build_log": [
+  "좌석 생성 455석 (spec seats_total=455)",
+  "라인셋 20개 (배튼 높이 [가정] 8.7m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "#1 SUS LIGHT",
+   "kind": "light",
+   "z": -2.2,
+   "y": 13.9,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#2 SUS LIGHT",
+   "kind": "light",
+   "z": -5.2,
+   "y": 13.9,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "#3 SUS LIGHT",
+   "kind": "light",
+   "z": -8.2,
+   "y": 13.9,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SCREEN",
+   "kind": "fly",
+   "z": 0.3,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "PLACARD",
+   "kind": "fly",
+   "z": 0.15,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.4,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#1 CEILING REFLECTOR",
+   "kind": "fly",
+   "z": -1.0,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#1 SET",
+   "kind": "fly",
+   "z": -1.6,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#1 DRAW",
+   "kind": "fly",
+   "z": -2.8,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#2 SET",
+   "kind": "fly",
+   "z": -3.4,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#2 CEILING REFLECTOR",
+   "kind": "fly",
+   "z": -4.0,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#3 SET",
+   "kind": "fly",
+   "z": -4.6,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#2 DRAW",
+   "kind": "fly",
+   "z": -5.8,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#4 SET",
+   "kind": "fly",
+   "z": -6.4,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#3 CEILING REFLECTOR",
+   "kind": "fly",
+   "z": -7.0,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#5 SET",
+   "kind": "fly",
+   "z": -7.6,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#6 SET",
+   "kind": "fly",
+   "z": -8.8,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#4 CEILING REFLECTOR",
+   "kind": "fly",
+   "z": -9.4,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "#7 SET",
+   "kind": "fly",
+   "z": -10.0,
+   "y": 8.7,
+   "x0": -9.3,
+   "x1": 9.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -11.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 5.625,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "R": {
+   "w": 5.625,
+   "src": "[가정] (무대 폭 − 프로시니엄 폭) ÷ 2",
+   "assumed": true
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

@@ -1,0 +1,400 @@
+{
+ "id": "seoulju_cc_hall",
+ "name": "서울주문화센터 공연장 (WUCC Concert Hall)",
+ "glb": "venues/seoulju_cc_hall/seoulju_cc_hall.glb",
+ "region": "울산 울주군",
+ "kind": "proscenium",
+ "seats_spec": 326,
+ "seats_built": 322,
+ "fixtures_built": 0,
+ "info": "서울주문화센터 공연장 (WUCC Concert Hall) — 조사(spec.json) 기반 자동 생성. 좌석 322석. ⚠️ 실측 아님. ⚠️ 좌석배치도가 없어 3~14열의 구역별 좌석 수는 가정(합계만 kocacadb 322 에 맞춤). 앞 두 열 양옆 구역은 도면에서 비스듬하나 곧은 열로. 대관 페이지 못 찾음",
+ "light_note": "조명: 보유 131대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 11.4,
+ "screen": [
+  0,
+  2.29,
+  -4.355
+ ],
+ "dims": {
+  "name": "서울주문화센터 공연장 (WUCC Concert Hall)",
+  "stageW": 24.94,
+  "stageD": 8.71,
+  "stageH": 0.69,
+  "apronD": 2.52,
+  "proW": 11.34,
+  "proH": 6.52,
+  "houseW": 16.9,
+  "houseD": 19.0,
+  "ceilH": 12.0,
+  "stageX": [
+   -10.48,
+   14.46
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856861",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#856861",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#cf9f6c",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#d6c8b0",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#d8a46c",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#e74f4f",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a2c28",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 131,
+ "fit_depth": null,
+ "grid_h": 15.5,
+ "hang_h": 15.14,
+ "assumed_keys": [
+  "proWall"
+ ],
+ "assumption_count": 16,
+ "sources": [
+  "refs/r12_kocacadb_report_ALL.json (kocacadb 극장기술정보)",
+  "refs/r12_kocacadb_WESTULJU-C-S.pdf (단면 2025, 1/100 A2 → 28.3pt/m — 무대 바닥 page y 968.7 에서 그리드 상·하면 525/530.7 = 15.68/15.5 로 맞춤, 영점선 page x 1048.8 (하늘막 8.002 표식 1275.5 로 확인))",
+  "refs/r12_kocacadb_WESTULJU-C-G.pdf (평면 2025, 같은 축척, 영점선 page y 561, 앞 두 열 의자 그림)",
+  "refs/_page.html (공연장 정보 «총 322 석»)",
+  "refs/r12_kocacadb_diagram-West_Ulju.pdf (음향 계통도)",
+  "refs/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "무대 벽 = 날개 값(walls_from_wings): x -10.48 ~ 14.46 (프로시니엄 11.34 + 하수 4.81 / 상수 8.79)",
+  "좌석 생성 322석 (spec seats_total=326)",
+  "라인셋 10개 (배튼 높이 [가정] 8.41m)",
+  "[가정] 앞무대조명 높이 없음 → 8.41m",
+  "[가정] 조명봉 1 높이 없음 → 8.41m",
+  "[가정] 조명봉 2 높이 없음 → 8.41m",
+  "[가정] 조명봉 3 높이 없음 → 8.41m",
+  "[가정] 하늘막상단조명 높이 없음 → 8.41m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 131"
+ ],
+ "rig": [
+  {
+   "name": "앞무대조명",
+   "kind": "light",
+   "z": 1.251,
+   "y": 8.41,
+   "x0": -6.03,
+   "x1": 6.03,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -0.995,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -3.25,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -5.25,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -6.447,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 (Ceiling Light Batten)",
+   "kind": "light",
+   "z": 13.03,
+   "y": 9.3,
+   "x0": -7.03,
+   "x1": 7.03,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 좌 (Box Boom)",
+   "kind": "boom",
+   "z": 5.3,
+   "y": 6.4,
+   "x0": -8.4,
+   "x1": -8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "측면투광실 우 (Box Boom)",
+   "kind": "boom",
+   "z": 5.3,
+   "y": 6.4,
+   "x0": 8.0,
+   "x1": 8.4,
+   "assumed": false,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "면막",
+   "kind": "fly",
+   "z": -0.191,
+   "y": 8.41,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -0.49,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -1.56,
+   "y": 8.41,
+   "x0": -6.78,
+   "x1": 6.78,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -2.777,
+   "y": 8.41,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "영사막",
+   "kind": "fly",
+   "z": -3.69,
+   "y": 8.41,
+   "x0": -6.3,
+   "x1": 6.3,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -3.946,
+   "y": 8.41,
+   "x0": -6.775,
+   "x1": 6.775,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -4.82,
+   "y": 8.41,
+   "x0": -6.8,
+   "x1": 6.8,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -6.978,
+   "y": 8.41,
+   "x0": -6.775,
+   "x1": 6.775,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "검정하늘막",
+   "kind": "fly",
+   "z": -7.339,
+   "y": 8.41,
+   "x0": -6.62,
+   "x1": 6.62,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "하늘막",
+   "kind": "fly",
+   "z": -8.002,
+   "y": 8.41,
+   "x0": -6.625,
+   "x1": 6.625,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -8.71,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.81,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 8.79,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Robert Juliat 310HF",
+   "c": 48,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS Source Four",
+   "c": 50,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "CYC Chroma-Q Studio Force II 72",
+   "c": 8,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Claypaky Axcor Profile 600",
+   "c": 8,
+   "k": ""
+  },
+  {
+   "t": "Follow Spot Robert Juliat OZ (LED)",
+   "c": 1,
+   "k": "follow"
+  }
+ ]
+}

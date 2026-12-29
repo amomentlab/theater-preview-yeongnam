@@ -1,0 +1,186 @@
+{
+ "id": "daegu_concerthouse_chamber",
+ "name": "대구콘서트하우스 챔버홀 (Daegu Concert House Chamber Hall)",
+ "glb": "venues/daegu_concerthouse_chamber/daegu_concerthouse_chamber.glb",
+ "region": "대구 중구",
+ "kind": "proscenium",
+ "seats_spec": 248,
+ "seats_built": 244,
+ "fixtures_built": 0,
+ "info": "대구콘서트하우스 챔버홀 (Daegu Concert House Chamber Hall) — 조사(spec.json) 기반 자동 생성. 좌석 244석. ⚠️ 실측 아님. ⚠️ 단면도 없음: 단 높이는 SGL 표고 두 개로 계산, 천장·그리드는 가정. 무대 사다리꼴 → 직사각",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.6,
+  -4.825
+ ],
+ "dims": {
+  "name": "대구콘서트하우스 챔버홀 (Daegu Concert House Chamber Hall)",
+  "stageW": 10.2,
+  "stageD": 9.65,
+  "stageH": 1.0,
+  "apronD": 0.0,
+  "proW": 10.2,
+  "proH": 8.0,
+  "houseW": 14.45,
+  "houseD": 15.2,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffffcf",
+   "seat": false
+  },
+  "객석단": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffffcf",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#ffcf8f",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 9.0,
+ "hang_h": 9.0,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 12,
+ "sources": [
+  "refs/챔버홀 평면도_1.pdf (대구콘서트하우스 «소공연장 평면도-1» A1 1/50·A3 1/100 — 열 간격 «950» = 55px/57.4px·m 로 축척 확인)",
+  "refs/img_chamberstage_view01.jpg (누리집 챔버홀 사진)",
+  "대구콘서트하우스 누리집 무대기술자료 챔버홀 https://www.daeguconcerthouse.or.kr/index.do?menu_id=00000174",
+  "refs/챔버홀 평면도.dwg (안 씀)"
+ ],
+ "build_log": [
+  "좌석 생성 244석 (spec seats_total=248)",
+  "라인셋 0개 (배튼 높이 [가정] 9.0m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "무대 조명 트러스 1",
+   "kind": "light",
+   "z": -1.0,
+   "y": 9.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "무대 조명 트러스 2",
+   "kind": "light",
+   "z": -4.0,
+   "y": 9.0,
+   "x0": -4.5,
+   "x1": 4.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 앞 조명 트러스",
+   "kind": "light",
+   "z": 1.5,
+   "y": 7.5,
+   "x0": -5.0,
+   "x1": 5.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -9.65,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

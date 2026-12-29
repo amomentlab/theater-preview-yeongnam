@@ -1,0 +1,415 @@
+{
+ "id": "yeongju_arts_grand",
+ "name": "영주문화예술회관 까치홀(대공연장) (Yeongju Culture & Arts Center Kkachi Hall)",
+ "glb": "venues/yeongju_arts_grand/yeongju_arts_grand.glb",
+ "region": "경북 영주시",
+ "kind": "proscenium",
+ "seats_spec": 498,
+ "seats_built": 492,
+ "fixtures_built": 0,
+ "info": "영주문화예술회관 까치홀(대공연장) (Yeongju Culture & Arts Center Kkachi Hall) — 조사(spec.json) 기반 자동 생성. 좌석 492석. ⚠️ 실측 아님. ⚠️ 가정 많음: 단면도에 치수가 없어 높이(무대 높이·단 높이·그리드)는 무대 깊이로 축척을 추정해 판독. 라인셋 종류·조명기 목록 없음",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.4,
+ "screen": [
+  0,
+  2.1,
+  -5.0
+ ],
+ "dims": {
+  "name": "영주문화예술회관 까치홀(대공연장) (Yeongju Culture & Arts Center Kkachi Hall)",
+  "stageW": 20.8,
+  "stageD": 10.0,
+  "stageH": 0.5,
+  "apronD": 1.9,
+  "proW": 20.8,
+  "proH": 6.2,
+  "houseW": 24.5,
+  "houseD": 18.4,
+  "ceilH": 9.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3030",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3a",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.8,
+ "hang_h": 18.5,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 28,
+ "sources": [
+  "refs/floorPlan02_zoom.jpg (영주문화예술회관 누리집 평면도 — 치수 «7,650»=237px(표시 2100px 폭 기준) → 31px/m, 무대 «20,800»·«10,000»으로 확인)",
+  "refs/floorPlan03_zoom.jpg (같은 누리집 단면도, 치수 없음 — 무대 깊이 10.0m = 510px(표시 2576px 폭) → 51px/m 로 축척 추정)",
+  "refs/floorPlan01.png (누리집 회관소개 «무대 208㎡, 20.8m × 10m»)"
+ ],
+ "build_log": [
+  "좌석 생성 492석 (spec seats_total=498)",
+  "라인셋 22개 (배튼 높이 [가정] 7.9m)",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "천장 조명 1 Ceiling FOH",
+   "kind": "light",
+   "z": 5.0,
+   "y": 8.5,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장투광실 Ceiling Room (팔로우 스폿)",
+   "kind": "light",
+   "z": 10.2,
+   "y": 10.6,
+   "x0": -3.0,
+   "x1": 3.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "라인셋 1",
+   "kind": "fly",
+   "z": -1.078,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 2",
+   "kind": "fly",
+   "z": -1.314,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 3",
+   "kind": "fly",
+   "z": -1.725,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 4",
+   "kind": "fly",
+   "z": -2.235,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 5",
+   "kind": "fly",
+   "z": -2.588,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 6",
+   "kind": "fly",
+   "z": -3.02,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 7",
+   "kind": "fly",
+   "z": -3.333,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 8",
+   "kind": "fly",
+   "z": -3.627,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 9",
+   "kind": "fly",
+   "z": -3.941,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 10",
+   "kind": "fly",
+   "z": -4.333,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 11",
+   "kind": "fly",
+   "z": -4.843,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 12",
+   "kind": "fly",
+   "z": -5.098,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 13",
+   "kind": "fly",
+   "z": -5.549,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 14",
+   "kind": "fly",
+   "z": -6.235,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 15",
+   "kind": "fly",
+   "z": -6.549,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 16",
+   "kind": "fly",
+   "z": -6.941,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 17",
+   "kind": "fly",
+   "z": -7.392,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 18",
+   "kind": "fly",
+   "z": -7.608,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 19",
+   "kind": "fly",
+   "z": -7.804,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 20",
+   "kind": "fly",
+   "z": -8.255,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 21",
+   "kind": "fly",
+   "z": -9.02,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "라인셋 22",
+   "kind": "fly",
+   "z": -9.412,
+   "y": 7.9,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -10.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

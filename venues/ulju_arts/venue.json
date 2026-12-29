@@ -1,0 +1,487 @@
+{
+ "id": "ulju_arts",
+ "name": "울주문화예술회관 공연장",
+ "glb": "venues/ulju_arts/ulju_arts.glb",
+ "region": "울산 울주군",
+ "kind": "proscenium",
+ "seats_spec": 342,
+ "seats_built": 342,
+ "fixtures_built": 0,
+ "info": "울주문화예술회관 공연장 — 조사(spec.json) 기반 자동 생성. 좌석 342석. ⚠️ 실측 아님. ⚠️ KOPIS 387석과 도면 칸 세기 342석이 다름(도면 따름). 객석 경사는 단면 단을 직선 근사. 투광실 높이 가정.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.9,
+ "screen": [
+  0,
+  2.5,
+  -5.05
+ ],
+ "dims": {
+  "name": "울주문화예술회관 공연장",
+  "stageW": 25.8,
+  "stageD": 10.1,
+  "stageH": 0.9,
+  "apronD": 1.9,
+  "proW": 12.8,
+  "proH": 6.0,
+  "houseW": 19.4,
+  "houseD": 17.6,
+  "ceilH": 8.5
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#5a4a3e",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 18.5,
+ "hang_h": 19.4,
+ "assumed_keys": [
+  "hang"
+ ],
+ "assumption_count": 32,
+ "sources": [
+  "울주문화예술회관 대관 https://www.ucf.or.kr/rent/rent_info.html (평면도 zip v=20260427)",
+  "refs/unzip/전체평면도.pdf (무대·객석 평면 2026.4판, 250dpi 렌더 56.2px/m — 25,800·6,600 치수로 축척)",
+  "refs/unzip/무대평면도.pdf (무대 평면)",
+  "refs/unzip/단면도.pdf (무대·객석 단면, 200dpi 38.3px/m — 6,600 기둥 간격으로 축척)",
+  "refs/unzip/지상1층평면도.pdf",
+  "refs/unzip/울주문화예술회관 장치봉 허용 하중표.pdf"
+ ],
+ "build_log": [
+  "[가정] 피트 덮개를 무대 높이로 올린 상태로 생성",
+  "좌석 생성 342석 (spec seats_total=342)",
+  "라인셋 20개 (배튼 높이 [가정] 8.1m)",
+  "[가정] 02 앞 조명봉 [판독: 표 머리 잘림] 높이 없음 → 8.1m",
+  "[가정] NO.1 SUSPENSION LIGHT BATTEN 높이 없음 → 8.1m",
+  "[가정] NO.2 SUSPENSION LIGHT BATTEN 높이 없음 → 8.1m",
+  "[가정] NO.3 SUSPENSION LIGHT BATTEN 높이 없음 → 8.1m",
+  "[가정] NO.4 SUSPENSION LIGHT BATTEN 높이 없음 → 8.1m",
+  "[가정] UPPER HORIZONT LIGHT BATTEN 높이 없음 → 8.1m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "02 앞 조명봉 [판독: 표 머리 잘림]",
+   "kind": "light",
+   "z": 0.42,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.1 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.36,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -3.39,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -5.2,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.4 SUSPENSION LIGHT BATTEN",
+   "kind": "light",
+   "z": -7.0,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "UPPER HORIZONT LIGHT BATTEN",
+   "kind": "light",
+   "z": -7.36,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "투광실 하수(32)",
+   "kind": "boom",
+   "z": 6.6,
+   "y": 4.5,
+   "x0": -9.6,
+   "x1": -9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "투광실 상수(33)",
+   "kind": "boom",
+   "z": 6.6,
+   "y": 4.5,
+   "x0": 9.0,
+   "x1": 9.6,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장 투광 브리지(34)",
+   "kind": "light",
+   "z": 8.0,
+   "y": 8.6,
+   "x0": -4.0,
+   "x1": 4.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SAFETY CURTAIN",
+   "kind": "fly",
+   "z": -0.63,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "MAIN CURTAIN",
+   "kind": "fly",
+   "z": -0.91,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 SET BATTEN",
+   "kind": "fly",
+   "z": -1.78,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 SET BATTEN",
+   "kind": "fly",
+   "z": -2.06,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 SET BATTEN",
+   "kind": "fly",
+   "z": -2.35,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -2.92,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -3.86,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FRONT SCREEN",
+   "kind": "fly",
+   "z": -4.1,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 SET BATTEN",
+   "kind": "fly",
+   "z": -4.33,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 SET BATTEN",
+   "kind": "fly",
+   "z": -4.62,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 SET BATTEN",
+   "kind": "fly",
+   "z": -4.88,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 SET BATTEN",
+   "kind": "fly",
+   "z": -5.54,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 SET BATTEN",
+   "kind": "fly",
+   "z": -5.8,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 UPPER SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -6.19,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 DRAW CURTAIN",
+   "kind": "fly",
+   "z": -6.58,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "FRONT SOUND REFLECTION BOARD",
+   "kind": "fly",
+   "z": -7.83,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9 SET BATTEN",
+   "kind": "fly",
+   "z": -8.09,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10 SET BATTEN",
+   "kind": "fly",
+   "z": -8.36,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -8.62,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 HORIZONT CURTAIN",
+   "kind": "fly",
+   "z": -8.85,
+   "y": 8.1,
+   "x0": -7.5,
+   "x1": 7.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.1,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 6.5,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 6.5,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

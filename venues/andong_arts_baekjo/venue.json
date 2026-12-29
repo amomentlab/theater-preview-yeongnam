@@ -1,0 +1,503 @@
+{
+ "id": "andong_arts_baekjo",
+ "name": "안동문화예술의전당 백조홀 (Andong Culture & Art Center Baekjo Hall)",
+ "glb": "venues/andong_arts_baekjo/andong_arts_baekjo.glb",
+ "region": "경북 안동시",
+ "kind": "blackbox",
+ "seats_spec": 279,
+ "seats_built": 277,
+ "fixtures_built": 0,
+ "info": "안동문화예술의전당 백조홀 (Andong Culture & Art Center Baekjo Hall) — 조사(spec.json) 기반 자동 생성. 좌석 277석. ⚠️ 실측 아님. ⚠️ 2층(고정) 좌석 수는 도면 112 vs 극장DB 108 — 도면 값을 씀",
+ "light_note": "조명: 보유 367대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 8.57,
+ "screen": [
+  0,
+  1.6,
+  -4.553
+ ],
+ "dims": {
+  "name": "안동문화예술의전당 백조홀 (Andong Culture & Art Center Baekjo Hall)",
+  "stageW": 18.06,
+  "stageD": 9.11,
+  "stageH": 0.0,
+  "apronD": 0.0,
+  "proW": 18.06,
+  "proH": 10.6,
+  "houseW": 18.06,
+  "houseD": 13.0,
+  "ceilH": 10.6
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2622",
+   "seat": false
+  },
+  "객석단": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2622",
+   "seat": false
+  },
+  "벽": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#1a1a1c",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#4a4a4a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#3a3a3a",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  }
+ },
+ "fixtures_spec": 367,
+ "fit_depth": 8.965,
+ "grid_h": 9.17,
+ "hang_h": 8.67,
+ "assumed_keys": [],
+ "assumption_count": 4,
+ "sources": [
+  "refs/kocacadb_filePutFloorplan_ANDONG-BJ-G.pdf (평면, 벽–벽 18.06m(극장DB 9028×2) = 362pt → 20.0pt/m)",
+  "refs/kocacadb_filePutCrossSect_ANDONG-BJ-S.pdf (단면 1/100, 2025.12 — 라인셋 번호 18개로 축척 28.18pt/m·영점선 x666.4pt, 잔차 1.8pt)",
+  "refs/web/seat_1f.svg (안동문화예술의전당 누리집 백조홀 좌석배치도 https://www.andong.go.kr/arts/contents.do?mId=0603020000)",
+  "refs/web/photo_01~03.png (누리집 백조홀 사진)",
+  "refs/kocacadb_report_ALL.json (극장DB)",
+  "refs/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 277석 (spec seats_total=279)",
+  "라인셋 24개 (배튼 높이 [가정] 8.2m)",
+  "[가정] 천장조명봉 3 높이 없음 → 8.2m",
+  "[가정] 천장조명봉 2 높이 없음 → 8.2m",
+  "[가정] 천장조명봉 1 높이 없음 → 8.2m",
+  "[가정] 조명봉 1 높이 없음 → 8.2m",
+  "[가정] 조명봉 2 높이 없음 → 8.2m",
+  "[가정] 조명봉 3 높이 없음 → 8.2m",
+  "[가정] 하늘막상단조명 높이 없음 → 8.2m",
+  "[가정] 좌측 측면조명봉 높이 없음 → 8.2m",
+  "[가정] 우측 측면조명봉 높이 없음 → 8.2m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 367"
+ ],
+ "rig": [
+  {
+   "name": "천장조명봉 3",
+   "kind": "light",
+   "z": 7.315,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 2",
+   "kind": "light",
+   "z": 4.244,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "천장조명봉 1",
+   "kind": "light",
+   "z": 1.38,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 1",
+   "kind": "light",
+   "z": -2.25,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2",
+   "kind": "light",
+   "z": -4.45,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3",
+   "kind": "light",
+   "z": -6.755,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "하늘막상단조명",
+   "kind": "light",
+   "z": -8.06,
+   "y": 8.2,
+   "x0": -8.02,
+   "x1": 8.02,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "좌측 측면조명봉",
+   "kind": "light",
+   "z": 2.431,
+   "y": 8.2,
+   "x0": 2.21,
+   "x1": 8.73,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "우측 측면조명봉",
+   "kind": "light",
+   "z": 2.431,
+   "y": 8.2,
+   "x0": -8.73,
+   "x1": -2.21,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -0.055,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -1.255,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -1.865,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -2.645,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 1",
+   "kind": "fly",
+   "z": -2.895,
+   "y": 8.2,
+   "x0": -8.7,
+   "x1": 8.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -3.255,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -3.85,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 8",
+   "kind": "fly",
+   "z": -5.23,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 9",
+   "kind": "fly",
+   "z": -5.71,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 10",
+   "kind": "fly",
+   "z": -6.255,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 11",
+   "kind": "fly",
+   "z": -7.008,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "끌막 2",
+   "kind": "fly",
+   "z": -7.865,
+   "y": 8.2,
+   "x0": -8.7,
+   "x1": 8.7,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 12",
+   "kind": "fly",
+   "z": -8.56,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 13",
+   "kind": "fly",
+   "z": -8.965,
+   "y": 8.2,
+   "x0": -8.015,
+   "x1": 8.015,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": false,
+  "z0": 0.0,
+  "z1": -8.965,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 0.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 0.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "Fresnel Spotlight — Leviton / 8\" Theater Fresnel 2000W",
+   "c": 56,
+   "k": "fresnel"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 9,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 9,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 21,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 35,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 72,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ERS — ETC / Source Four 750W",
+   "c": 10,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom — ETC / Source Four Zoom 750W",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Zoom — ETC / Source Four Zoom 750W",
+   "c": 12,
+   "k": "ers"
+  },
+  {
+   "t": "PAR Can — - / PAR64 CP61 1000W",
+   "c": 40,
+   "k": "par"
+  },
+  {
+   "t": "PAR Can — - / PAR64 CP62 1000W",
+   "c": 30,
+   "k": "par"
+  },
+  {
+   "t": "CYC. Light — - 500W",
+   "c": 26,
+   "k": "cyc"
+  },
+  {
+   "t": "Moving Light — Martin / Mac2000 1200W",
+   "c": 6,
+   "k": ""
+  },
+  {
+   "t": "Follow Spotlight — San-ei / XPS-1003SR 1000W",
+   "c": 1,
+   "k": "follow"
+  },
+  {
+   "t": "Strobe — Martin / Atomic 3000",
+   "c": 2,
+   "k": ""
+  },
+  {
+   "t": "Fog Machine — High End / FQ-100",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Hazer Machine — Look Solusions / Unique 2.1",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Dry ice Machine — City Theatrical / Aquafog 3300",
+   "c": 2,
+   "k": "haze"
+  },
+  {
+   "t": "Black Light — Griven / GR0102 Wood400",
+   "c": 2,
+   "k": ""
+  }
+ ]
+}

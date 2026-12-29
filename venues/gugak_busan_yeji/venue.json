@@ -1,0 +1,395 @@
+{
+ "id": "gugak_busan_yeji",
+ "name": "국립부산국악원 예지당 (National Gugak Center Busan, Yejidang)",
+ "glb": "venues/gugak_busan_yeji/gugak_busan_yeji.glb",
+ "region": "부산 부산진구",
+ "kind": "proscenium",
+ "seats_spec": 276,
+ "seats_built": 273,
+ "fixtures_built": 0,
+ "info": "국립부산국악원 예지당 (National Gugak Center Busan, Yejidang) — 조사(spec.json) 기반 자동 생성. 좌석 273석. ⚠️ 실측 아님. ⚠️ 객석 평면도가 없어 객석 폭·구역 x 는 좌석도 비례로 가정. 무대실 폭 20m 는 평면 판독(±0.5). 라인셋은 단면 표식 순서로 맞춤. 휠체어 3 미작도",
+ "light_note": "조명: 보유 114대 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.4,
+ "screen": [
+  0,
+  2.5100000000000002,
+  -4.5
+ ],
+ "dims": {
+  "name": "국립부산국악원 예지당 (National Gugak Center Busan, Yejidang)",
+  "stageW": 20.0,
+  "stageD": 9.0,
+  "stageH": 0.91,
+  "apronD": 0.9,
+  "proW": 12.0,
+  "proH": 6.0,
+  "houseW": 15.2,
+  "houseD": 16.3,
+  "ceilH": 8.0
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#85685d",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#85685d",
+   "seat": false
+  },
+  "벽": {
+   "set": "wood_plywood",
+   "tile": 1.0,
+   "tint": "#947961",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#b8afa2",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#2a2624",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ff4f53",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "plaster_white",
+   "tile": 0.6,
+   "tint": "#3a3030",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": 114,
+ "fit_depth": null,
+ "grid_h": 12.5,
+ "hang_h": 13.11,
+ "assumed_keys": [],
+ "assumption_count": 15,
+ "sources": [
+  "국립부산국악원 대관안내 https://busan.gugak.go.kr/BG/contents/BG0104010000.do",
+  "refs/gb_무대기기.hwp (무대기술정보, 국립부산국악원 예지당)",
+  "refs/gb_단면도(PDF).pdf (소공연장 무대단면도 1/100(A3) 래스터 — 27.2pt/m: 치수 9.2m = 250.5pt, 2680 = 72.5pt 로 확인. 기준 = 무대 앞끝 page x 468, 무대 바닥 page y 627)",
+  "refs/gb_평면도(PDF).pdf (소공연장 무대평면도 — 무대만)",
+  "refs/gb_seat_plan_img02.gif (누리집 좌석배치도)",
+  "refs/*.dwg (못 읽음)"
+ ],
+ "build_log": [
+  "좌석 생성 273석 (spec seats_total=276)",
+  "라인셋 현수막걸이대 높이 8.11 → 7.8 (객석 천장 8.00m(spec house.ceiling_height)−0.2)",
+  "라인셋 12개 (배튼 높이 [가정] 8.11m)",
+  "[가정] 조명봉 1 (LA1) 높이 없음 → 8.11m",
+  "[가정] 조명봉 2 (LA2) 높이 없음 → 8.11m",
+  "[가정] 조명봉 3 (LA3) 높이 없음 → 8.11m",
+  "[가정] 호리전트 조명봉 (UH) 높이 없음 → 8.11m",
+  "조명기 0대 배치",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) 114"
+ ],
+ "rig": [
+  {
+   "name": "조명봉 1 (LA1)",
+   "kind": "light",
+   "z": -0.75,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 2 (LA2)",
+   "kind": "light",
+   "z": -3.5,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "조명봉 3 (LA3)",
+   "kind": "light",
+   "z": -6.39,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "호리전트 조명봉 (UH)",
+   "kind": "light",
+   "z": -7.03,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "객석 조명봉",
+   "kind": "light",
+   "z": 5.6,
+   "y": 7.6,
+   "x0": -5.5,
+   "x1": 5.5,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "현수막 걸이대 (PB)",
+   "kind": "fly",
+   "z": 0.32,
+   "y": 7.8,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null,
+   "clamped": 8.11,
+   "clamp_by": "객석 천장 8.00m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "면막 (CC)",
+   "kind": "fly",
+   "z": -0.35,
+   "y": 8.11,
+   "x0": -6.6,
+   "x1": 6.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 1",
+   "kind": "fly",
+   "z": -1.24,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 2",
+   "kind": "fly",
+   "z": -4.19,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 3",
+   "kind": "fly",
+   "z": -4.49,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "드로우커튼 1 (DC)",
+   "kind": "fly",
+   "z": -4.88,
+   "y": 8.11,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "드로우커튼 2 (DC)",
+   "kind": "fly",
+   "z": -7.35,
+   "y": 8.11,
+   "x0": -8.6,
+   "x1": 8.6,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 4",
+   "kind": "fly",
+   "z": -7.5,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 5",
+   "kind": "fly",
+   "z": -7.75,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 6",
+   "kind": "fly",
+   "z": -8.0,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "장치봉 7",
+   "kind": "fly",
+   "z": -8.15,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "호리전트막 (HC)",
+   "kind": "fly",
+   "z": -8.3,
+   "y": 8.11,
+   "x0": -7.0,
+   "x1": 7.0,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -9.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 4.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 4.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": [
+  {
+   "t": "LED Moving Robe Robin DLS",
+   "c": 4,
+   "k": ""
+  },
+  {
+   "t": "LED Moving Ayrton Diablo",
+   "c": 17,
+   "k": ""
+  },
+  {
+   "t": "Moving Ayrton Ghibli",
+   "c": 15,
+   "k": ""
+  },
+  {
+   "t": "Moving Clay Paky B-Eye K20",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "LED Bar Rush Batten",
+   "c": 12,
+   "k": ""
+  },
+  {
+   "t": "ERS Source Four Zoom 15-30",
+   "c": 20,
+   "k": "ers"
+  },
+  {
+   "t": "ERS Source Four Zoom 25-50",
+   "c": 16,
+   "k": "ers"
+  },
+  {
+   "t": "PAR64",
+   "c": 10,
+   "k": "par"
+  },
+  {
+   "t": "Plano Convex 2kW Robert Juliat",
+   "c": 8,
+   "k": ""
+  }
+ ]
+}
