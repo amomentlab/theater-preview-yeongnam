@@ -1,0 +1,646 @@
+{
+ "id": "keimyung_arts_center",
+ "name": "계명아트센터",
+ "glb": "venues/keimyung_arts_center/keimyung_arts_center.glb",
+ "region": "대구 달서구",
+ "kind": "proscenium",
+ "seats_spec": 1928,
+ "seats_built": 1928,
+ "fixtures_built": 0,
+ "info": "계명아트센터 — 조사(spec.json) 기반 자동 생성. 좌석 1928석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 14.8,
+ "screen": [
+  0,
+  2.63,
+  -9.0
+ ],
+ "dims": {
+  "name": "계명아트센터",
+  "stageW": 54.0,
+  "stageD": 18.0,
+  "stageH": 1.03,
+  "apronD": 1.0,
+  "proW": 18.0,
+  "proH": 11.5,
+  "houseW": 38.0,
+  "houseD": 35.5,
+  "ceilH": 15.4
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 28.7,
+ "hang_h": 29.73,
+ "assumed_keys": [
+  "hang",
+  "proWall"
+ ],
+ "assumption_count": 14,
+ "sources": [
+  "refs/site_seat.jpg",
+  "refs/STAGE SECTION 06.pdf",
+  "refs/1F FLOOR PLAN 02.pdf",
+  "refs/2F FLOOR PLAN 03.pdf",
+  "refs/3F FLOOR PLAN 04.pdf",
+  "refs/MAIN STAGE GROUND PLAN 05.pdf"
+ ],
+ "build_log": [
+  "좌석 생성 1928석 (spec seats_total=1928)",
+  "객석 천장 단(ceiling_steps): 앞 15.4 · z 14.0 부터 18.6 · z 22.0 부터 21.2",
+  "라인셋 45개 (배튼 높이 [가정] 13.73m)",
+  "[가정] SET BATTEN 08 (조명용 [가정]) 높이 없음 → 13.73m",
+  "[가정] SET BATTEN 20 (조명용 [가정]) 높이 없음 → 13.73m",
+  "[가정] SET BATTEN 30 (조명용 [가정]) 높이 없음 → 13.73m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "CEILING LIGHT BATTEN",
+   "kind": "light",
+   "z": 1.92,
+   "y": 15.0,
+   "x0": -8.0,
+   "x1": 8.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET BATTEN 08 (조명용 [가정])",
+   "kind": "light",
+   "z": -3.4,
+   "y": 13.73,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET BATTEN 20 (조명용 [가정])",
+   "kind": "light",
+   "z": -7.94,
+   "y": 13.73,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET BATTEN 30 (조명용 [가정])",
+   "kind": "light",
+   "z": -12.04,
+   "y": 13.73,
+   "x0": -9.0,
+   "x1": 9.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "SET #00",
+   "kind": "fly",
+   "z": 0.37,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "OPERA CURTAIN",
+   "kind": "fly",
+   "z": -0.39,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 01",
+   "kind": "fly",
+   "z": -0.92,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 02",
+   "kind": "fly",
+   "z": -1.37,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 03",
+   "kind": "fly",
+   "z": -1.72,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 04",
+   "kind": "fly",
+   "z": -2.03,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 05",
+   "kind": "fly",
+   "z": -2.33,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 06",
+   "kind": "fly",
+   "z": -2.81,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 07",
+   "kind": "fly",
+   "z": -3.13,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 09",
+   "kind": "fly",
+   "z": -3.83,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 10",
+   "kind": "fly",
+   "z": -4.21,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 11",
+   "kind": "fly",
+   "z": -4.58,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 12",
+   "kind": "fly",
+   "z": -5.07,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 13",
+   "kind": "fly",
+   "z": -5.56,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 14",
+   "kind": "fly",
+   "z": -5.99,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 15",
+   "kind": "fly",
+   "z": -6.31,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 16",
+   "kind": "fly",
+   "z": -6.64,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 17",
+   "kind": "fly",
+   "z": -6.91,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 18",
+   "kind": "fly",
+   "z": -7.29,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 19",
+   "kind": "fly",
+   "z": -7.6,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 21",
+   "kind": "fly",
+   "z": -8.29,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 22",
+   "kind": "fly",
+   "z": -8.58,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 23",
+   "kind": "fly",
+   "z": -8.89,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 24",
+   "kind": "fly",
+   "z": -9.26,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 25",
+   "kind": "fly",
+   "z": -9.81,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 26",
+   "kind": "fly",
+   "z": -10.19,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 27",
+   "kind": "fly",
+   "z": -10.57,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 28",
+   "kind": "fly",
+   "z": -11.05,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 29",
+   "kind": "fly",
+   "z": -11.59,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 31",
+   "kind": "fly",
+   "z": -12.52,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 32",
+   "kind": "fly",
+   "z": -12.94,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 33",
+   "kind": "fly",
+   "z": -13.48,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 34",
+   "kind": "fly",
+   "z": -13.97,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 35",
+   "kind": "fly",
+   "z": -14.46,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 36",
+   "kind": "fly",
+   "z": -14.87,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 37",
+   "kind": "fly",
+   "z": -15.34,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 38",
+   "kind": "fly",
+   "z": -15.87,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 39",
+   "kind": "fly",
+   "z": -16.24,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 40",
+   "kind": "fly",
+   "z": -16.64,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "SET BATTEN 41",
+   "kind": "fly",
+   "z": -16.9,
+   "y": 13.73,
+   "x0": -11.5,
+   "x1": 11.5,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -18.0,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 18.0,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 18.0,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

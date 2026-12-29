@@ -1,0 +1,533 @@
+{
+ "id": "bongsan_gaon_hall",
+ "name": "봉산문화회관 가온홀",
+ "glb": "venues/bongsan_gaon_hall/bongsan_gaon_hall.glb",
+ "region": "대구 중구",
+ "kind": "proscenium",
+ "seats_spec": 419,
+ "seats_built": 419,
+ "fixtures_built": 0,
+ "info": "봉산문화회관 가온홀 — 조사(spec.json) 기반 자동 생성. 좌석 419석. ⚠️ 실측 아님.",
+ "light_note": "조명: 보유 자료 없음 · 걸이별 배치 자료 없음 → 모델에 조명기 안 그림",
+ "floor": "^(바닥|단_)",
+ "seat": "^(?:좌석|방석)_(.+)_(\\d+)$",
+ "planCut": 7.7,
+ "screen": [
+  0,
+  2.7,
+  -5.2
+ ],
+ "dims": {
+  "name": "봉산문화회관 가온홀",
+  "stageW": 18.4,
+  "stageD": 10.4,
+  "stageH": 1.1,
+  "apronD": 0.5,
+  "proW": 11.5,
+  "proH": 7.14,
+  "houseW": 19.0,
+  "houseD": 17.3,
+  "ceilH": 8.3,
+  "stageX": [
+   -17.3,
+   9.2
+  ]
+ },
+ "textures": {
+  "무대마루": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "피트": {
+   "set": "stage_floor_black",
+   "tile": 1.2,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "객석바닥": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "객석단": {
+   "set": "carpet_grey",
+   "tile": 1.5,
+   "tint": "#b8b8b8",
+   "seat": false
+  },
+  "벽": {
+   "set": "brick_red",
+   "tile": 1.0,
+   "tint": "#ffffff",
+   "seat": false
+  },
+  "무대벽": {
+   "set": "concrete_dark",
+   "tile": 2.0,
+   "tint": "#5a5a5a",
+   "seat": false
+  },
+  "천장재": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#c9bba8",
+   "seat": false
+  },
+  "프로시니엄": {
+   "set": "plaster_white",
+   "tile": 2.0,
+   "tint": "#3a3a40",
+   "seat": false
+  },
+  "막": {
+   "set": "curtain_velvet",
+   "tile": 1.5,
+   "tint": "#7a1822",
+   "seat": false
+  },
+  "좌석천": {
+   "set": "fabric_upholstery",
+   "tile": 0.4,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "좌석틀": {
+   "set": "wood_plywood",
+   "tile": 0.6,
+   "tint": "#ffffff",
+   "seat": true
+  },
+  "난간": {
+   "set": "wood_plywood",
+   "tile": 0.8,
+   "tint": "#ffffff",
+   "seat": false
+  }
+ },
+ "fixtures_spec": null,
+ "fit_depth": null,
+ "grid_h": 15.0,
+ "hang_h": 16.1,
+ "assumed_keys": [
+  "hang",
+  "proWall"
+ ],
+ "assumption_count": 10,
+ "sources": [
+  "refs/site_gaonhall_seat.xlsx",
+  "refs/site_gaonhalldwg1.pdf",
+  "refs/site_gaonhalldwg2_new.pdf",
+  "refs/site_01_01_b.jpg"
+ ],
+ "build_log": [
+  "날개 따로 그림: 무대 폭 18.4 (spec) · 날개 바깥 x -17.3 ~ 9.2 (프로시니엄 11.5 + 날개 11.55/3.45)",
+  "무대 벽 = 날개 값(walls_from_wings): x -17.3 ~ 9.2 (프로시니엄 11.5 + 하수 11.55 / 상수 3.45)",
+  "좌석 생성 419석 (spec seats_total=419)",
+  "객석 천장 단(ceiling_steps): 앞 8.3 · z 3.0 부터 9.5 · z 6.0 부터 11.2",
+  "라인셋 34개 (배튼 높이 [가정] 9.44m)",
+  "[가정] 앞무대 조명봉 (APRON LIGHT) 높이 없음 → 9.44m",
+  "걸이 앞무대 조명봉 (APRON LIGHT) 높이 9.44 → 8.1 (객석 천장 8.30m(spec house.ceiling_height)−0.2)",
+  "[가정] NO.1 LIGHT BATTEN 높이 없음 → 9.44m",
+  "[가정] NO.2 LIGHT BATTEN 높이 없음 → 9.44m",
+  "[가정] NO.3 LIGHT BATTEN 높이 없음 → 9.44m",
+  "조명기 0대 배치",
+  "프로시니엄 벽 z 0 ~ 0.35 (영점선 = 아치의 무대 쪽 면, pros_zero=kocacadb)",
+  "보유 조명기 합계(디머·콘솔·렌즈·포그 제외) None"
+ ],
+ "rig": [
+  {
+   "name": "앞무대 조명봉 (APRON LIGHT)",
+   "kind": "light",
+   "z": 0.83,
+   "y": 8.1,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false,
+   "clamped": 9.44,
+   "clamp_by": "객석 천장 8.30m(spec house.ceiling_height)−0.2"
+  },
+  {
+   "name": "NO.1 LIGHT BATTEN",
+   "kind": "light",
+   "z": -1.32,
+   "y": 9.44,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.2 LIGHT BATTEN",
+   "kind": "light",
+   "z": -4.31,
+   "y": 9.44,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "NO.3 LIGHT BATTEN",
+   "kind": "light",
+   "z": -7.25,
+   "y": 9.44,
+   "x0": -6.0,
+   "x1": 6.0,
+   "assumed": true,
+   "count": null,
+   "y_range": null,
+   "count_assumed": false
+  },
+  {
+   "name": "방화막 (SAFETY CURTAIN)",
+   "kind": "fly",
+   "z": -0.34,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "면막 (HOUSE CURTAIN)",
+   "kind": "fly",
+   "z": -0.69,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.1 FLY SET",
+   "kind": "fly",
+   "z": -0.93,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.2 FLY SET",
+   "kind": "fly",
+   "z": -1.72,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.3 FLY SET",
+   "kind": "fly",
+   "z": -1.94,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.4 FLY SET",
+   "kind": "fly",
+   "z": -2.16,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.5 FLY SET",
+   "kind": "fly",
+   "z": -2.4,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.6 FLY SET",
+   "kind": "fly",
+   "z": -2.65,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.7 FLY SET",
+   "kind": "fly",
+   "z": -2.84,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.8 FLY SET",
+   "kind": "fly",
+   "z": -3.28,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.9 FLY SET",
+   "kind": "fly",
+   "z": -3.5,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.10 FLY SET",
+   "kind": "fly",
+   "z": -3.72,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.11 FLY SET",
+   "kind": "fly",
+   "z": -3.94,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.12 FLY SET",
+   "kind": "fly",
+   "z": -4.68,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.13 FLY SET",
+   "kind": "fly",
+   "z": -4.9,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.14 FLY SET",
+   "kind": "fly",
+   "z": -5.12,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.15 FLY SET",
+   "kind": "fly",
+   "z": -5.37,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.16 FLY SET",
+   "kind": "fly",
+   "z": -5.59,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.17 FLY SET",
+   "kind": "fly",
+   "z": -5.78,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.18 FLY SET",
+   "kind": "fly",
+   "z": -6.0,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.19 FLY SET",
+   "kind": "fly",
+   "z": -6.42,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.20 FLY SET",
+   "kind": "fly",
+   "z": -6.64,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.21 FLY SET",
+   "kind": "fly",
+   "z": -6.86,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.22 FLY SET",
+   "kind": "fly",
+   "z": -7.64,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.23 FLY SET",
+   "kind": "fly",
+   "z": -8.04,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.24 FLY SET",
+   "kind": "fly",
+   "z": -8.28,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "NO.25 FLY SET",
+   "kind": "fly",
+   "z": -8.53,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "호리존트 백 (CYCLORAMA WHITE)",
+   "kind": "fly",
+   "z": -8.97,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  },
+  {
+   "name": "호리존트 흑 (CYCLORAMA BLACK)",
+   "kind": "fly",
+   "z": -9.21,
+   "y": 9.44,
+   "x0": -6.25,
+   "x1": 6.25,
+   "assumed": true,
+   "count": null,
+   "load": null
+  }
+ ],
+ "wings": {
+  "pro": true,
+  "z0": 0.0,
+  "z1": -10.4,
+  "wall_z": 0.0,
+  "note": "",
+  "L": {
+   "w": 11.55,
+   "src": "spec stage.wing_left",
+   "assumed": false
+  },
+  "R": {
+   "w": 3.45,
+   "src": "spec stage.wing_right",
+   "assumed": false
+  },
+  "legs": null,
+  "leg_rigs": [],
+  "stock": "",
+  "stock_legs": ""
+ },
+ "lights": []
+}

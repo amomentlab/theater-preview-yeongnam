@@ -26,7 +26,7 @@
 - **테크니컬 라이더**(더 보기) — 무대에서 자동으로 채운 한국어·영어 라이더. 워드/PDF
 
 ### 단계별로 자세히
-- **1 극장** — 극장 선택 (처음엔 드림씨어터가 열린다 · 목록에 없으면 «치수로 만들기»)
+- **1 극장** — 극장 선택 (처음엔 계명아트센터가 열린다 · 목록에 없으면 «치수로 만들기»)
    - **이 공연을 다른 극장으로 옮기기** — 사람·세트·막·조명·장면을 통째로 옮기고 안 맞는 것을 알려 준다. «치수 그대로» / «무대에 맞춰»(간격만 줄임). «이 극장을 옮기기 전으로»로 되돌린다
 - **2 무대 ▸ 사람·국악기·세트** 올리기 — 버튼 → 무대 클릭으로 놓고 끌어서 이동, R 돌리기, ⌘D(Ctrl+D) 복제, ⌘Z(Ctrl+Z)·«↶ 되돌리기». 놓은 것을 클릭하면 오른쪽 위 편집 카드
    - 배우: 키(1.0~2.1m)·성별·서기/앉기(책상다리)·옷 색
@@ -53,12 +53,14 @@
 정적 파일이다. 아무 정적 호스팅(GitHub Pages 등)에 폴더째 올리거나, 로컬에서 `열기.command`(맥) 또는
 `python3 -m http.server` 후 `http://localhost:8000/index.html`. (GLB 를 읽으므로 `file://` 로 직접 열면 극장 모델이 안 뜬다)
 
-## 극장 (93곳 — 대구 14 · 경북 22 · 부산 25 · 울산 9 · 경남 23)
+## 극장 (112곳 — 대구 17 · 경북 27 · 부산 31 · 울산 9 · 경남 28)
 좌석 = 모델 좌석(공식 좌석) · 가정 = 공개 자료에 없어 [가정]으로 둔 값의 수 · 조사 노트 `venues/<id>/조사.md`. 공개 도면·기술자료·사진으로 세운 것이라 실제와 다를 수 있다 — 대관 전 극장 기술팀과 확인한다.
 다른 지역: [서울·경기·인천](https://amomentlab.github.io/theater-preview/) · [강원·충청](https://amomentlab.github.io/theater-preview-gangwon-chungcheong/) · [전라·광주](https://amomentlab.github.io/theater-preview-honam/) · [제주](https://amomentlab.github.io/theater-preview-jeju/)
 
-### 대구 (14곳)
+### 대구 (17곳)
+- 삼국유사교육문화회관 공연장 · 군위군 — 좌석 457석(공식 457) · 가정 35건 · `gunwi_samgukyusa_hall`
 - 대덕문화전당 공연장 (Daedeok Culture Hall) · 남구 — 좌석 530석(공식 536) · 가정 7건 · `daedeok_culture_hall`
+- 계명아트센터 · 달서구 — 좌석 1928석(공식 1928) · 가정 14건 · `keimyung_arts_center`
 - 달서아트센터 와룡홀 (Dalseo Arts Center Waryong Hall) · 달서구 — 좌석 209석(공식 212) · 가정 15건 · `dalseo_arts_waryong`
 - 달서아트센터 청룡홀 (Dalseo Arts Center Cheongryong Hall) · 달서구 — 좌석 455석(공식 460) · 가정 12건 · `dalseo_arts_cheongryong`
 - 대구문화예술회관 비슬홀 (Daegu Arts Center Biseul Hall) · 달서구 — 좌석 236석(공식 239) · 가정 3건 · `daegu_arts_biseul`
@@ -71,17 +73,23 @@
 - 수성아트피아 소극장 (Suseong Artpia Small Theater) · 수성구 — 좌석 297석(공식 301) · 가정 20건 · `suseong_artpia_small`
 - 수성아트피아 용지홀(대극장) (Suseong Artpia Yongji Hall) · 수성구 — 좌석 1147석(공식 1159) · 가정 16건 · `suseong_artpia_yongji`
 - 대구콘서트하우스 챔버홀 (Daegu Concert House Chamber Hall) · 중구 — 좌석 244석(공식 248) · 가정 12건 · `daegu_concerthouse_chamber`
+- 봉산문화회관 가온홀 · 중구 — 좌석 419석(공식 419) · 가정 10건 · `bongsan_gaon_hall`
 - 봉산문화회관 스페이스라온 (Bongsan Cultural Center Space Raon) · 중구 — 좌석 80석(공식 80) · 가정 10건 · `bongsan_space_raon`
 
-### 경북 (22곳)
+### 경북 (27곳)
 - 경산시민회관 대강당 (Gyeongsan Civic Center Auditorium) · 경산시 — 좌석 732석(공식 732) · 가정 14건 · `gyeongsan_civic_grand`
+- 경주예술의전당 원화홀 · 경주시 — 좌석 325석(공식 325) · 가정 14건 · `gyeongju_arts_wonhwa`
 - 경주예술의전당 화랑홀 (Gyeongju Arts Center Hwarang Hall) · 경주시 — 좌석 1019석(공식 1019) · 가정 25건 · `gyeongju_arts_hwarang`
+- 대가야문화누리 가야금홀 · 고령군 — 좌석 630석(공식 630) · 가정 29건 · `goryeong_gayageum_hall`
 - 구미문화예술회관 소공연장 (Gumi Arts Center Small Hall) · 구미시 — 좌석 280석(공식 283) · 가정 6건 · `gumi_arts_small`
 - 구미시문화예술회관 대공연장 (Gumi Arts Center Main Performance Hall) · 구미시 — 좌석 1183석(공식 1183) · 가정 27건 · `gumi_arts_grand`
+- 김천문화예술회관 대공연장 · 김천시 — 좌석 835석(공식 835) · 가정 28건 · `gimcheon_arts_grand`
+- 김천문화예술회관 소공연장 · 김천시 — 좌석 184석(공식 184) · 가정 29건 · `gimcheon_arts_small`
 - 문경문화예술회관 대공연장 (Mungyeong Culture & Arts Center Grand Hall) · 문경시 — 좌석 724석(공식 724) · 가정 9건 · `mungyeong_arts_grand`
 - 문경문화예술회관 문희아트홀 (Munhee Art Hall) · 문경시 — 좌석 313석(공식 313) · 가정 10건 · `mungyeong_munhee_hall`
 - 상주문화회관 대공연장 (Sangju Culture Hall Grand Theater) · 상주시 — 좌석 512석(공식 512) · 가정 21건 · `sangju_culture_grand`
 - 성주문화예술회관 대공연장 (Seongju Culture & Arts Center Main Hall) · 성주군 — 좌석 822석(공식 822) · 가정 19건 · `seongju_arts_grand`
+- 경상북도 동락관 · 안동시 — 좌석 862석(공식 862) · 가정 53건 · `gb_dongrak_hall`
 - 안동문화예술의전당 백조홀 (Andong Culture & Art Center Baekjo Hall) · 안동시 — 좌석 277석(공식 279) · 가정 4건 · `andong_arts_baekjo`
 - 안동문화예술의전당 웅부홀 (Andong Culture & Arts Center Woongbu Hall) · 안동시 — 좌석 984석(공식 994) · 가정 20건 · `andong_arts_ungbu`
 - 영덕무형문화재전수관 공연장 (Yeongdeok Intangible Cultural Heritage Training Center) · 영덕군 — 좌석 154석(공식 154) · 가정 5건 · `yeongdeok_intangible_center`
@@ -97,7 +105,9 @@
 - 대잠홀 (Daejam Hall) · 포항시 남구 — 좌석 597석(공식 597) · 가정 12건 · `pohang_daejam_hall`
 - 포항문화예술회관 대공연장 (Pohang Culture and Arts Center Main Hall) · 포항시 북구 — 좌석 973석(공식 973) · 가정 16건 · `pohang_arts_grand`
 
-### 부산 (25곳)
+### 부산 (31곳)
+- 낙동아트센터 앙상블극장 · 강서구 — 좌석 280석(공식 280) · 가정 8건 · `nakdong_ensemble`
+- 낙동아트센터 콘서트홀 · 강서구 — 좌석 974석(공식 974) · 가정 24건 · `nakdong_concert`
 - 금정문화회관 금빛누리홀 (대공연장) · 금정구 — 좌석 874석(공식 880) · 가정 24건 · `geumjeong_geumbit`
 - 금정문화회관 은빛샘홀 (소공연장) · 금정구 — 좌석 389석(공식 394) · 가정 22건 · `geumjeong_eunbit`
 - 정관에듀파크 소학대홀 · 기장군 — 좌석 618석(공식 626) · 가정 15건 · `jeonggwan_sohakdae`
@@ -106,6 +116,7 @@
 - 부산문화회관 사랑채극장 (Sarangche Theater, Busan Cultural Center) · 남구 — 좌석 308석(공식 312) · 가정 14건 · `bscc_sarangchae`
 - 부산문화회관 중극장 (Busan Cultural Center Medium Theater) · 남구 — 좌석 775석(공식 783) · 가정 19건 · `bscc_mid`
 - 부산문화회관 챔버홀 (Busan Cultural Center Chamber Hall) · 남구 — 좌석 410석(공식 410) · 가정 11건 · `bscc_chamber`
+- 부산예술회관 공연장 · 남구 — 좌석 295석(공식 295) · 가정 27건 · `bsart_hall`
 - 부산시민회관 대극장 (Busan Citizen's Hall Grand Theater) · 동구 — 좌석 1606석(공식 1624) · 가정 20건 · `busan_citizen_grand`
 - 부산시민회관 소극장 (Busan Citizen's Hall Little Theater) · 동구 — 좌석 389석(공식 395) · 가정 18건 · `busan_citizen_small`
 - 동래문화회관 대극장 · 동래구 — 좌석 505석(공식 505) · 가정 7건 · `dongnae_grand`
@@ -114,11 +125,14 @@
 - 국립부산국악원 예지당 (National Gugak Center Busan, Yejidang) · 부산진구 — 좌석 273석(공식 276) · 가정 15건 · `gugak_busan_yeji`
 - 부산광역시교육청학생예술문화회관 대극장 (Busan Education Arts and Culture Center for Students, Grand Theater) · 북구 — 좌석 989석(공식 999) · 가정 22건 · `busan_edu_student_grand`
 - 부산북구문화예술회관 공연장 · 북구 — 좌석 341석(공식 341) · 가정 17건 · `busan_bukgu_art`
+- 부산학생예술문화회관 소극장 · 북구 — 좌석 132석(공식 132) · 가정 23건 · `busan_edu_student_small`
 - 을숙도문화회관 대공연장 · 사하구 — 좌석 709석(공식 709) · 가정 33건 · `eulsukdo_grand`
 - 을숙도문화회관 소공연장 · 사하구 — 좌석 208석(공식 208) · 가정 10건 · `eulsukdo_small`
 - F1963 석천홀 · 수영구 — 좌석 450석(공식 450) · 가정 4건 · `f1963_seokcheon`
 - 영도문화예술회관 봉래홀 · 영도구 — 좌석 422석(공식 428) · 가정 15건 · `yeongdo_bongnae`
 - 영도문화예술회관 절영홀 · 영도구 — 좌석 151석(공식 153) · 가정 9건 · `yeongdo_jeolyeong`
+- 민주공원 소극장(작은방) · 중구 — 좌석 116석(공식 116) · 가정 15건 · `demopark_small`
+- 민주공원 중극장(큰방) · 중구 — 좌석 416석(공식 416) · 가정 14건 · `demopark_hall`
 - 소향씨어터 우리은행홀 · 해운대구 — 좌석 1134석(공식 1134) · 가정 62건 · `sohyang_theater`
 - 영화의전당 하늘연극장 (Busan Cinema Center Haneulyeon Theater) · 해운대구 — 좌석 833석(공식 841) · 가정 18건 · `dureraum_haneul`
 - 해운대문화회관 고운홀 (Haeundae Cultural Center, Goun Hall) · 해운대구 — 좌석 130석(공식 130) · 가정 13건 · `haeundae_cc_goun`
@@ -135,7 +149,7 @@
 - 울산광역시학생교육문화회관 소원홀(대공연장) · 중구 — 좌석 701석(공식 711) · 가정 6건 · `ulsan_student_edu_grand`
 - 울산중구문화의전당 함월홀 · 중구 — 좌석 494석(공식 499) · 가정 13건 · `ulsan_junggu_hamwol`
 
-### 경남 (23곳)
+### 경남 (28곳)
 - 거제문화예술회관 대극장 (Geoje Arts Center Grand Theater) · 거제시 — 좌석 1087석(공식 1087) · 가정 5건 · `geoje_arts_grand`
 - 거제문화예술회관 소극장 (Geoje Arts Center Small Theater) · 거제시 — 좌석 418석(공식 418) · 가정 7건 · `geoje_arts_small`
 - 거창문화센터 공연장 (Geochang Cultural Center Theater) · 거창군 — 좌석 700석(공식 700) · 가정 11건 · `geochang_culture`
@@ -145,6 +159,9 @@
 - 밀양아리랑아트센터 대공연장 (Miryang Arirang Art Center Grand) · 밀양시 — 좌석 765석(공식 765) · 가정 62건 · `miryang_arirang_grand`
 - 밀양아리랑아트센터 소공연장 (Miryang Arirang Art Center Small) · 밀양시 — 좌석 236석(공식 236) · 가정 28건 · `miryang_arirang_small`
 - 사천시문화예술회관 대공연장 (Sacheon City Culture & Art Center Grand Hall) · 사천시 — 좌석 814석(공식 814) · 가정 18건 · `sacheon_arts_grand`
+- 산청문화예술회관 대공연장 · 산청군 — 좌석 492석(공식 492) · 가정 52건 · `sancheong_arts_grand`
+- 양산문화예술회관 대공연장 · 양산시 — 좌석 788석(공식 788) · 가정 14건 · `yangsan_arts_grand`
+- 양산문화예술회관 소공연장 · 양산시 — 좌석 162석(공식 162) · 가정 22건 · `yangsan_arts_small`
 - 의령군민문화회관 공연장 (Uiryeong Cultural Center Performance Hall) · 의령군 — 좌석 354석(공식 354) · 가정 9건 · `uiryeong_civic`
 - 경남문화예술회관 대공연장 (Gyeongnam Culture & Art Center Grand Hall) · 진주시 — 좌석 1528석(공식 1528) · 가정 13건 · `gnac_grand`
 - 창녕문화예술회관 대공연장 (Changnyeong Culture & Arts Center Grand Theater) · 창녕군 — 좌석 490석(공식 490) · 가정 15건 · `changnyeong_arts_grand`
@@ -156,6 +173,8 @@
 - 진해아트홀 공연장 (Jinhae Arts Hall) · 창원시 진해구 — 좌석 590석(공식 590) · 가정 10건 · `jinhae_arthall`
 - 통영국제음악당 블랙박스 (TIMF Black Box) · 통영시 — 좌석 254석(공식 254) · 가정 6건 · `tongyeong_timf_blackbox`
 - 통영국제음악당 콘서트홀 (TIMF Concert Hall) · 통영시 — 좌석 1309석(공식 1309) · 가정 10건 · `tongyeong_timf_concert`
+- 통영시민문화회관 대극장 · 통영시 — 좌석 868석(공식 868) · 가정 11건 · `tongyeong_civic_grand`
+- 통영시민문화회관 소극장 · 통영시 — 좌석 290석(공식 290) · 가정 11건 · `tongyeong_civic_small`
 - 함안문화예술회관 대공연장 (Haman Culture & Art Center Main Hall) · 함안군 — 좌석 504석(공식 504) · 가정 10건 · `haman_arts_grand`
 - 함양문화예술회관 대공연장 (Hamyang Culture & Arts Center Great Theater) · 함양군 — 좌석 480석(공식 480) · 가정 21건 · `hamyang_arts_grand`
 - 합천군문화예술회관 공연장 (Hapcheon Culture & Arts Center Theatre) · 합천군 — 좌석 340석(공식 340) · 가정 9건 · `hapcheon_arts`
