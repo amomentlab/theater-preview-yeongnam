@@ -127,7 +127,7 @@
   /* r31: 첫 화면 · 조건 넣기 · 점검판 · 공유 · 라이더 */
   #logo{background:none;border:0;padding:0;margin:0 6px 0 0;color:var(--text);font:700 15px/1 inherit;font-family:inherit;cursor:pointer;white-space:nowrap} #logo b{color:var(--acc)}
   header button.go{background:var(--acc);color:#111;border-color:var(--acc);font-weight:700}
-  #regionMenu>summary{border:1px solid var(--acc);color:var(--acc);border-radius:999px;padding:6px 12px;white-space:nowrap} #regionMenu>div{left:12px;right:auto} #regionMenu .cur{color:var(--dim);cursor:default} .regionInMore{display:none!important} @media (max-width:800px){ .regionInMore{display:contents!important} } /* r15(12-30 연출가 «서울 경기권에서 다른 지역으로 넘어갈 수 있는 버튼»): 다른 지역 링크가 첫 화면 작은 글씨뿐이라 극장을 고른 뒤엔 넘어갈 길이 없었다 → 머리줄에 지역 단추 */ #home .hmOther a{display:inline-block;padding:5px 12px;margin:3px 2px;border:1px solid #9fd3ff66;border-radius:999px;text-decoration:none}
+  #regionMenu>summary{border:1px solid var(--acc);color:var(--acc);border-radius:999px;padding:6px 12px;white-space:nowrap} #regionMenu>div{left:12px;right:auto} #regionList a{display:block;color:var(--text);text-decoration:none;padding:9px 8px;border-radius:8px} #regionList a:hover,#regionList a:active{background:#ffffff14;color:var(--acc)} /* r16: 목록 링크가 브라우저 기본 파란 밑줄·20px 로 손가락에 작았다 → 38px 칸 */ #regionMenu .cur{color:var(--dim);cursor:default} #regionMenu .rgShort{display:none} .regionInMore{display:none!important} @media (max-width:800px){ .regionInMore{display:contents!important} } /* r15(12-30 연출가 «서울 경기권에서 다른 지역으로 넘어갈 수 있는 버튼»): 다른 지역 링크가 첫 화면 작은 글씨뿐이라 극장을 고른 뒤엔 넘어갈 길이 없었다 → 머리줄에 지역 단추 */ #home .hmOther a{display:inline-block;padding:5px 12px;margin:3px 2px;border:1px solid #9fd3ff66;border-radius:999px;text-decoration:none}
   .menu{position:relative} .menu>summary{list-style:none;cursor:pointer} .menu>summary::-webkit-details-marker{display:none}
   .menu>div{position:fixed;top:46px;right:12px;z-index:30;display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px;min-width:170px;box-shadow:0 12px 30px #0008} .menu>div .b{text-align:left}
   body.home{grid-template-columns:0 1fr;grid-template-rows:0 1fr} body.home>header,body.home>aside,body.home #status,body.home #hint,body.home #insp,body.home .labels,body.home #toast{display:none!important} body.home>main{grid-column:1/3;grid-row:1/3}
@@ -184,7 +184,7 @@
   .menu>div{top:54px} .menu .grp{font-size:12px;color:var(--dim);padding:6px 10px 0}
   #insp{width:300px} body.flat .step{display:flex!important}
   @media (max-width:1180px){ #steps button{padding:10px 9px;font-size:14px} #shareBtn{display:none} }
-  @media (max-width:800px){ body{grid-template-columns:1fr;grid-template-rows:auto 50vh 1fr} header{flex-wrap:wrap;overflow:visible} #logo{order:0} #regionMenu{display:none!important} /* r15 검증: 390폭에서 지역 단추가 «더 보기»를 둘째 줄로 밀어 머리줄이 46px 늘었다 → 모바일은 «더 보기» 메뉴 맨 위에 지역 목록 */ header .sp{order:1} #undoBtn{order:2} #more{order:3} #steps{order:4;width:100%;margin:0;justify-content:space-between} #steps button{padding:8px 8px;font-size:14px;gap:4px} #tabs{bottom:8px} #tabs button{padding:8px 9px;font-size:13px} #tabs .k{display:none} #status{bottom:58px} .menu>div{top:50px} body.keys #hint{display:none} .step{padding:16px 16px 24px} }
+  @media (max-width:800px){ body{grid-template-columns:1fr;grid-template-rows:auto 50vh 1fr} header{flex-wrap:wrap;overflow:visible} #logo{order:0} #regionMenu{order:0} #regionMenu .rgName{display:none} #regionMenu .rgShort{display:inline} #undoBtn .ulab{display:none} } @media (max-width:380px){ header button.b,header summary.b{padding:8px 8px!important} header{gap:6px!important} /* r16 검증: 360폭에서 15px 모자라 «더 보기»가 둘째 줄로 → 단추 여백 12→8·간격 8→6 */ } @media (max-width:800px){ /* r16 연출가 12-30 «지역마다 옮겨 다니게 버튼에»: 모바일에서 «더 보기» 안에만 있어 안 보였다 → 머리줄에 «📍 지역 ▾» 짧게, 자리는 «되돌리기»를 ↶ 기호만 남겨 마련(머리줄 높이 그대로) */ header .sp{order:1} #undoBtn{order:2} #more{order:3} #steps{order:4;width:100%;margin:0;justify-content:space-between} #steps button{padding:8px 8px;font-size:14px;gap:4px} #tabs{bottom:8px} #tabs button{padding:8px 9px;font-size:13px} #tabs .k{display:none} #status{bottom:58px} .menu>div{top:50px} body.keys #hint{display:none} .step{padding:16px 16px 24px} }
   body.dark .lab.dim{opacity:1} .lab.dim{font-size:13px;padding:3px 7px}
   .step .quick button.arm,.step .add button.arm{background:var(--text);color:#111;border-color:var(--text);font-weight:700}
   .pl{max-height:none} .cq .wide{margin:6px 0} .cq .acc{margin-top:4px}
@@ -265,7 +265,7 @@
   <nav id="steps" aria-label="단계"></nav>
 
   <div class="sp"></div>
-  <button class="b" id="undoBtn" title="⌘Z / Ctrl+Z">↶ 되돌리기</button>
+  <button class="b" id="undoBtn" title="되돌리기 ⌘Z / Ctrl+Z" aria-label="되돌리기">↶<span class="ulab"> 되돌리기</span></button>
   <button class="b" id="takeBtn" title="지금 무대를 담아 두고 비교한다">시안</button>
   <button class="b" id="shareBtn">공유</button>
   <details class="menu" id="more"><summary class="b" style="background:var(--panel);border:1px solid var(--line);border-radius:6px">더 보기</summary><div>
@@ -571,7 +571,7 @@ const VENUES = {
 };
 // venues/index.json → 각 venue.json (빌더가 만든 매니페스트). file:// 로 열면 못 읽어 «직접 입력»만 남는다
 (function(){ const rm=document.getElementById('regionMenu'), oth=SITE.others||(SITE.other?[SITE.other]:[]); if(!rm||!oth.length) return; /* r15: 머리줄 지역 단추 — 첫 화면을 닫은 뒤에도 다른 4개 사이트로 간다. 로컬(TP_SITE 비어 있음)에선 숨김 */
-  const cur=SITE.label||'서울·경기·인천'; document.getElementById('regionBtn').textContent='📍 '+cur+' ▾';
+  const cur=SITE.label||'서울·경기·인천'; document.getElementById('regionBtn').innerHTML='📍 <span class="rgName">'+cur+'</span><span class="rgShort">지역</span> ▾';
   document.getElementById('regionList').innerHTML='<span class="grp">다른 지역 극장 보기</span>'+oth.map(o=>`<a class="b" href="${o.url}">${o.label}</a>`).join('')+`<span class="b cur">✓ ${cur} (지금)</span>`; rm.hidden=false;
   const mv=document.querySelector('#more>div'); if(mv){ const g=document.createElement('div'); g.className='regionInMore'; g.style.cssText='display:contents'; g.innerHTML='<span class="grp">다른 지역 극장 보기</span>'+oth.map(o=>`<a class="b" href="${o.url}">${o.label}</a>`).join(''); mv.prepend(g); } })();
 function hmCount(){ const el=document.getElementById('hmTag'); if(!el) return; const K=Object.keys(VENUES).filter(k=>k!=='param'); if(!K.length) return; /* yn 검증: 사이트 이름(SITE.label)이 있으면 제목·링크와 같은 이름을 쓴다 */ const ed=K.filter(k=>/^해외/.test(regionOf(k,VENUES[k]))).length, kr=K.length-ed;   /* 글자 고정값(141·3·144)은 극장을 더할 때 낡는다 → 받은 목록으로 센다 */
